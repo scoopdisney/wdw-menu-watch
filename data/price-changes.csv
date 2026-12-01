@@ -2862,3 +2862,113 @@ Detected,Restaurant,Park,Item,Category,Old Price,New Price,Change,Percent,Source
 2026-11-28 18:41,Sanaa,Animal Kingdom Villas - Kidani Village,African Starr Mojito,Specialty Cocktails,16.50,17.00,0.50,3.0%,animal-kingdom-villas-kidani/sanaa
 2026-11-28 18:41,Sanaa Lounge,Animal Kingdom Villas - Kidani Village,African Starr Mojito,Specialty Cocktails,16.50,17.00,0.50,3.0%,animal-kingdom-villas-kidani/sanaa-lounge
 2026-12-01 04:28,Casey's Corner,Magic Kingdom,Holiday Wreath Straw Clip,Holiday Souvenir Exclusives,8.49,14.08,5.59,65.8%,magic-kingdom/caseys-corner
+2026-12-01 23:28,Tutto Gusto Wine Cellar,EPCOT,"Le Difese, Tenuta San Guido",Vini Rossi,41.00,150.00,109.00,265.9%,epcot/tutto-gusto-wine-cellar
+2026-12-01 23:28,Tutto Italia Ristorante,EPCOT,Polipo Grigliato,Antipasti,24.00,25.00,1.00,4.2%,epcot/tutto-italia-ristorante
+2026-12-01 23:28,Tutto Italia Ristorante,EPCOT,Carpaccio di Manzo*,Antipasti,24.00,27.00,3.00,12.5%,epcot/tutto-italia-ristorante
+2026-12-01 23:28,Tutto Italia Ristorante,EPCOT,Prosciutto di Parma,Antipasti,20.00,21.00,1.00,5.0%,epcot/tutto-italia-ristorante
+2026-12-01 23:28,Tutto Italia Ristorante,EPCOT,Tagliere,Antipasti,45.00,46.00,1.00,2.2%,epcot/tutto-italia-ristorante
+2026-12-01 23:28,Tutto Italia Ristorante,EPCOT,Bistecca*,Secondi,47.00,52.00,5.00,10.6%,epcot/tutto-italia-ristorante
+2026-12-01 23:28,Tutto Italia Ristorante,EPCOT,Pesce Spada*,Secondi,36.00,37.00,1.00,2.8%,epcot/tutto-italia-ristorante
+2026-12-01 23:28,Tutto Italia Ristorante,EPCOT,Mare e Monti,Secondi,52.00,53.00,1.00,1.9%,epcot/tutto-italia-ristorante
+2026-12-01 23:28,Tutto Italia Ristorante,EPCOT,Fettuccine,Pasta,26.00,28.00,2.00,7.7%,epcot/tutto-italia-ristorante
+2026-12-01 23:28,Tutto Italia Ristorante,EPCOT,Lasagne alla Bolognese,Pasta,29.00,30.00,1.00,3.4%,epcot/tutto-italia-ristorante
+2026-12-01 23:28,Tutto Italia Ristorante,EPCOT,Gnocchi Sorrentina,Pasta,29.00,30.00,1.00,3.4%,epcot/tutto-italia-ristorante
+2026-12-01 23:28,Tutto Italia Ristorante,EPCOT,Crispy Potatoes,Contorni (Sides),8.00,9.00,1.00,12.5%,epcot/tutto-italia-ristorante
+2026-12-01 23:28,Tutto Italia Ristorante,EPCOT,Mushrooms,Contorni (Sides),8.00,9.00,1.00,12.5%,epcot/tutto-italia-ristorante
+2026-12-01 23:28,Tutto Italia Ristorante,EPCOT,Mozzarella Sticks,Kids' Entrées,11.00,12.00,1.00,9.1%,epcot/tutto-italia-ristorante
+2026-12-01 23:28,Tutto Italia Ristorante,EPCOT,Chicken Tenders,Kids' Entrées,11.00,12.00,1.00,9.1%,epcot/tutto-italia-ristorante
+2026-12-01 23:28,Tutto Italia Ristorante,EPCOT,Cheese or Pepperoni Pizza,Kids' Entrées,11.00,12.00,1.00,9.1%,epcot/tutto-italia-ristorante
+2026-12-01 23:28,Tutto Italia Ristorante,EPCOT,Peroni,Birra,39.00,40.00,1.00,2.6%,epcot/tutto-italia-ristorante
+2026-12-01 23:28,Tutto Italia Ristorante,EPCOT,Bud Light,Birra,28.00,29.00,1.00,3.6%,epcot/tutto-italia-ristorante
+2026-12-01 23:28,Tutto Italia Ristorante,EPCOT,"Prosecco, Terre Di Bacco, Glera NV",Vino,52.00,55.00,3.00,5.8%,epcot/tutto-italia-ristorante
+2026-12-01 23:28,Tutto Italia Ristorante,EPCOT,"Rosa Regale, Spumante Dolci Banfi, Brachetto NV",Vino,64.00,66.00,2.00,3.1%,epcot/tutto-italia-ristorante
+2026-12-01 23:28,Tutto Italia Ristorante,EPCOT,"Pinot Grigio, Terre di Bacco",Vino,45.00,46.00,1.00,2.2%,epcot/tutto-italia-ristorante
+2026-12-01 23:28,Tutto Italia Ristorante,EPCOT,"Gavi, Batasiolo, Cortese",Vino,62.00,64.00,2.00,3.2%,epcot/tutto-italia-ristorante
+2026-12-01 23:28,Tutto Italia Ristorante,EPCOT,"Pecorino, Il Feuduccio",Vino,72.00,75.00,3.00,4.2%,epcot/tutto-italia-ristorante
+2026-12-01 23:28,Tutto Italia Ristorante,EPCOT,"Soave Classico Superiore, Pieropan",Vino,61.00,66.00,5.00,8.2%,epcot/tutto-italia-ristorante
+2026-12-01 23:28,Tutto Italia Ristorante,EPCOT,"Centine Rosé, Banfi",Vino,52.00,66.00,14.00,26.9%,epcot/tutto-italia-ristorante
+2026-12-01 23:28,Tutto Italia Ristorante,EPCOT,"Chianti, Terre Di Bacco",Vino,45.00,46.00,1.00,2.2%,epcot/tutto-italia-ristorante
+2026-12-01 23:28,Tutto Italia Ristorante,EPCOT,"Chianti Classico, Vescine Capotondo",Vino,65.00,69.00,4.00,6.2%,epcot/tutto-italia-ristorante
+2026-12-01 23:28,Tutto Italia Ristorante,EPCOT,"Chianti Classico Riserva, Vescine",Vino,104.00,108.00,4.00,3.8%,epcot/tutto-italia-ristorante
+2026-12-01 23:28,Tutto Italia Ristorante,EPCOT,"Pinot Nero, Lavis",Vino,59.00,60.00,1.00,1.7%,epcot/tutto-italia-ristorante
+2026-12-01 23:28,Tutto Italia Ristorante,EPCOT,"Valpolicella, Allegrini",Vino,69.00,73.00,4.00,5.8%,epcot/tutto-italia-ristorante
+2026-12-01 23:28,Tutto Italia Ristorante,EPCOT,"Langhe Nebbiolo, Massolino",Vino,95.00,98.00,3.00,3.2%,epcot/tutto-italia-ristorante
+2026-12-01 23:28,Tutto Italia Ristorante,EPCOT,"Montepulciano D'Abruzzo, La Quercia",Vino,52.00,55.00,3.00,5.8%,epcot/tutto-italia-ristorante
+2026-12-01 23:28,Tutto Italia Ristorante,EPCOT,"Lucente, Luce",Vino,99.00,103.00,4.00,4.0%,epcot/tutto-italia-ristorante
+2026-12-01 23:28,Tutto Italia Ristorante,EPCOT,"Aglianico Riserva, La Fortezza",Vino,143.00,138.00,-5.00,-3.5%,epcot/tutto-italia-ristorante
+2026-12-01 23:28,Tutto Italia Ristorante,EPCOT,"Ali Toscana, Donna Laura",Vino,65.00,71.00,6.00,9.2%,epcot/tutto-italia-ristorante
+2026-12-01 23:28,Tutto Italia Ristorante,EPCOT,"Nero D'Avola, Stemmari",Vino,59.00,60.00,1.00,1.7%,epcot/tutto-italia-ristorante
+2026-12-01 23:28,Tutto Italia Ristorante,EPCOT,Fabrizia,Limoncello,12.00,14.00,2.00,16.7%,epcot/tutto-italia-ristorante
+2026-12-01 23:28,Tutto Italia Ristorante,EPCOT,Fabrizia Crema,Limoncello,12.00,14.00,2.00,16.7%,epcot/tutto-italia-ristorante
+2026-12-01 23:28,Tutto Italia Ristorante,EPCOT,Fabrizia Pistacchio,Limoncello,12.00,14.00,2.00,16.7%,epcot/tutto-italia-ristorante
+2026-12-01 23:28,Tutto Italia Ristorante,EPCOT,Di Capri,Limoncello,15.00,16.00,1.00,6.7%,epcot/tutto-italia-ristorante
+2026-12-01 23:28,Tutto Italia Ristorante,EPCOT,Molinari Extra,Sambuca,13.00,14.00,1.00,7.7%,epcot/tutto-italia-ristorante
+2026-12-01 23:28,Tutto Italia Ristorante,EPCOT,Basilica Black,Sambuca,11.00,14.00,3.00,27.3%,epcot/tutto-italia-ristorante
+2026-12-01 23:28,Tutto Italia Ristorante,EPCOT,Amaro Averna,Amari E Liquori,13.00,15.00,2.00,15.4%,epcot/tutto-italia-ristorante
+2026-12-01 23:28,Tutto Italia Ristorante,EPCOT,Amaro Montenegro,Amari E Liquori,13.00,15.00,2.00,15.4%,epcot/tutto-italia-ristorante
+2026-12-01 23:28,Tutto Italia Ristorante,EPCOT,Amaro Ramazzotti,Amari E Liquori,13.00,15.00,2.00,15.4%,epcot/tutto-italia-ristorante
+2026-12-01 23:28,Tutto Italia Ristorante,EPCOT,Cynar,Amari E Liquori,13.00,15.00,2.00,15.4%,epcot/tutto-italia-ristorante
+2026-12-01 23:28,Tutto Italia Ristorante,EPCOT,Disaronno Amaretto,Amari E Liquori,15.00,17.00,2.00,13.3%,epcot/tutto-italia-ristorante
+2026-12-01 23:28,Tutto Italia Ristorante,EPCOT,Frangelico Hazelnut Liqueur,Amari E Liquori,15.00,17.00,2.00,13.3%,epcot/tutto-italia-ristorante
+2026-12-01 23:28,Tutto Italia Ristorante,EPCOT,Fernet Branca,Amari E Liquori,13.00,14.00,1.00,7.7%,epcot/tutto-italia-ristorante
+2026-12-01 23:28,City Works Eatery & Pour House,Disney Springs,*Avocado Toast,Brunch (available Saturdays & Sundays / open - 3:00pm),19.95,20.45,0.50,2.5%,disney-springs/city-works
+2026-12-01 23:28,City Works Eatery & Pour House,Disney Springs,Stuffed French Toast,Brunch (available Saturdays & Sundays / open - 3:00pm),19.45,19.95,0.50,2.6%,disney-springs/city-works
+2026-12-01 23:28,City Works Eatery & Pour House,Disney Springs,Bananas Foster Pancakes,Brunch (available Saturdays & Sundays / open - 3:00pm),17.45,17.95,0.50,2.9%,disney-springs/city-works
+2026-12-01 23:28,City Works Eatery & Pour House,Disney Springs,Let It BLTE*,Brunch (available Saturdays & Sundays / open - 3:00pm),20.45,20.95,0.50,2.4%,disney-springs/city-works
+2026-12-01 23:28,City Works Eatery & Pour House,Disney Springs,*Breakfast Burger,Brunch (available Saturdays & Sundays / open - 3:00pm),21.95,22.45,0.50,2.3%,disney-springs/city-works
+2026-12-01 23:28,City Works Eatery & Pour House,Disney Springs,Chicken Biscuit Sandwich,Brunch (available Saturdays & Sundays / open - 3:00pm),20.95,21.45,0.50,2.4%,disney-springs/city-works
+2026-12-01 23:28,City Works Eatery & Pour House,Disney Springs,*Hangover Bowl,Brunch (available Saturdays & Sundays / open - 3:00pm),23.95,24.45,0.50,2.1%,disney-springs/city-works
+2026-12-01 23:28,City Works Eatery & Pour House,Disney Springs,*Chilaquiles,Brunch (available Saturdays & Sundays / open - 3:00pm),20.45,20.95,0.50,2.4%,disney-springs/city-works
+2026-12-01 23:28,City Works Eatery & Pour House,Disney Springs,Brisket Biscuits + Gravy,Brunch (available Saturdays & Sundays / open - 3:00pm),20.45,20.95,0.50,2.4%,disney-springs/city-works
+2026-12-01 23:28,City Works Eatery & Pour House,Disney Springs,Chicken + Waffles,Brunch (available Saturdays & Sundays / open - 3:00pm),21.95,22.45,0.50,2.3%,disney-springs/city-works
+2026-12-01 23:28,City Works Eatery & Pour House,Disney Springs,*Steak + Eggs,Brunch (available Saturdays & Sundays / open - 3:00pm),28.95,29.45,0.50,1.7%,disney-springs/city-works
+2026-12-01 23:28,City Works Eatery & Pour House,Disney Springs,Spicy Shrimp,To Share,18.95,19.45,0.50,2.6%,disney-springs/city-works
+2026-12-01 23:28,City Works Eatery & Pour House,Disney Springs,Carnivore Flatbread,To Share,20.45,21.45,1.00,4.9%,disney-springs/city-works
+2026-12-01 23:28,City Works Eatery & Pour House,Disney Springs,Pesto Margherita Flatbread,To Share,20.45,21.45,1.00,4.9%,disney-springs/city-works
+2026-12-01 23:28,City Works Eatery & Pour House,Disney Springs,Crab Rangoon Mozzarella Sticks,To Share,15.95,16.95,1.00,6.3%,disney-springs/city-works
+2026-12-01 23:28,City Works Eatery & Pour House,Disney Springs,Classic Sliders,To Share,16.45,17.95,1.50,9.1%,disney-springs/city-works
+2026-12-01 23:28,City Works Eatery & Pour House,Disney Springs,Tuna Sliders*,To Share,17.95,18.45,0.50,2.8%,disney-springs/city-works
+2026-12-01 23:28,City Works Eatery & Pour House,Disney Springs,Boneless Wings,To Share,16.95,17.45,0.50,2.9%,disney-springs/city-works
+2026-12-01 23:28,City Works Eatery & Pour House,Disney Springs,Crispy Smoked Wings,To Share,17.95,18.45,0.50,2.8%,disney-springs/city-works
+2026-12-01 23:28,City Works Eatery & Pour House,Disney Springs,Tuna Nachos*,To Share,18.95,19.45,0.50,2.6%,disney-springs/city-works
+2026-12-01 23:28,City Works Eatery & Pour House,Disney Springs,Shareable Trio,To Share,23.95,24.45,0.50,2.1%,disney-springs/city-works
+2026-12-01 23:28,City Works Eatery & Pour House,Disney Springs,1871 Chili,Soup & Salad,9.45,9.95,0.50,5.3%,disney-springs/city-works
+2026-12-01 23:28,City Works Eatery & Pour House,Disney Springs,Soup of the Day,Soup & Salad,9.45,9.95,0.50,5.3%,disney-springs/city-works
+2026-12-01 23:28,City Works Eatery & Pour House,Disney Springs,Steak Salad*,Soup & Salad,25.95,26.45,0.50,1.9%,disney-springs/city-works
+2026-12-01 23:28,City Works Eatery & Pour House,Disney Springs,BBQ Chicken Chopped Salad,Soup & Salad,20.95,21.45,0.50,2.4%,disney-springs/city-works
+2026-12-01 23:28,City Works Eatery & Pour House,Disney Springs,Chicken Caesar Salad,Soup & Salad,20.95,21.45,0.50,2.4%,disney-springs/city-works
+2026-12-01 23:28,City Works Eatery & Pour House,Disney Springs,Brisket Tacos,Tacos,20.95,21.45,0.50,2.4%,disney-springs/city-works
+2026-12-01 23:28,City Works Eatery & Pour House,Disney Springs,Fish Tacos,Tacos,22.45,22.95,0.50,2.2%,disney-springs/city-works
+2026-12-01 23:28,City Works Eatery & Pour House,Disney Springs,Spicy Shrimp Tacos,Tacos,21.45,21.95,0.50,2.3%,disney-springs/city-works
+2026-12-01 23:28,City Works Eatery & Pour House,Disney Springs,Black and Bleu Burger*,Burgers & Handhelds,22.45,22.95,0.50,2.2%,disney-springs/city-works
+2026-12-01 23:28,City Works Eatery & Pour House,Disney Springs,Scorpion Burger*,Burgers & Handhelds,22.45,22.95,0.50,2.2%,disney-springs/city-works
+2026-12-01 23:28,City Works Eatery & Pour House,Disney Springs,Tex Mex Burger*,Burgers & Handhelds,21.45,21.95,0.50,2.3%,disney-springs/city-works
+2026-12-01 23:28,City Works Eatery & Pour House,Disney Springs,Smokehouse Burger*,Burgers & Handhelds,22.45,22.95,0.50,2.2%,disney-springs/city-works
+2026-12-01 23:28,City Works Eatery & Pour House,Disney Springs,Southern Burger,Burgers & Handhelds,22.45,22.95,0.50,2.2%,disney-springs/city-works
+2026-12-01 23:28,City Works Eatery & Pour House,Disney Springs,Impossible™ Burger,Burgers & Handhelds,20.45,20.95,0.50,2.4%,disney-springs/city-works
+2026-12-01 23:28,City Works Eatery & Pour House,Disney Springs,Smash Burger Tacos,Burgers & Handhelds,21.45,21.95,0.50,2.3%,disney-springs/city-works
+2026-12-01 23:28,City Works Eatery & Pour House,Disney Springs,Fried Chicken Sandwich,Burgers & Handhelds,19.95,20.45,0.50,2.5%,disney-springs/city-works
+2026-12-01 23:28,City Works Eatery & Pour House,Disney Springs,Nashville Chicken Sandwich,Burgers & Handhelds,19.95,20.45,0.50,2.5%,disney-springs/city-works
+2026-12-01 23:28,City Works Eatery & Pour House,Disney Springs,Blackened Chicken Caesar Wrap,Burgers & Handhelds,19.45,19.95,0.50,2.6%,disney-springs/city-works
+2026-12-01 23:28,City Works Eatery & Pour House,Disney Springs,Cuban Sandwich,Burgers & Handhelds,19.45,19.95,0.50,2.6%,disney-springs/city-works
+2026-12-01 23:28,City Works Eatery & Pour House,Disney Springs,Grilled Lemon Salmon*,The Mains,33.95,34.95,1.00,2.9%,disney-springs/city-works
+2026-12-01 23:28,City Works Eatery & Pour House,Disney Springs,Smoked Meatloaf,The Mains,26.95,27.45,0.50,1.9%,disney-springs/city-works
+2026-12-01 23:28,City Works Eatery & Pour House,Disney Springs,Grilled Chicken Piccata,The Mains,28.95,29.45,0.50,1.7%,disney-springs/city-works
+2026-12-01 23:28,City Works Eatery & Pour House,Disney Springs,Seafood Platter,The Mains,40.95,41.95,1.00,2.4%,disney-springs/city-works
+2026-12-01 23:28,City Works Eatery & Pour House,Disney Springs,New York Strip Steak*,The Mains,37.95,38.95,1.00,2.6%,disney-springs/city-works
+2026-12-01 23:28,City Works Eatery & Pour House,Disney Springs,New York Strip & Shrimp*,The Mains,43.95,44.95,1.00,2.3%,disney-springs/city-works
+2026-12-01 23:28,City Works Eatery & Pour House,Disney Springs,Rigatoni,Pasta,23.95,24.45,0.50,2.1%,disney-springs/city-works
+2026-12-01 23:28,City Works Eatery & Pour House,Disney Springs,Smoked Cheddar Mac N' Cheese,Pasta,23.95,24.45,0.50,2.1%,disney-springs/city-works
+2026-12-01 23:28,City Works Eatery & Pour House,Disney Springs,Southern Mac N' Cheese,Pasta,23.95,24.45,0.50,2.1%,disney-springs/city-works
+2026-12-01 23:28,City Works Eatery & Pour House,Disney Springs,Spicy Shrimp Linguine,Pasta,26.95,27.45,0.50,1.9%,disney-springs/city-works
+2026-12-01 23:28,City Works Eatery & Pour House,Disney Springs,Chicken Pesto Linguine,Pasta,23.95,24.45,0.50,2.1%,disney-springs/city-works
+2026-12-01 23:28,City Works Eatery & Pour House,Disney Springs,Pulled Pork Sandwich,Smokehouse,18.95,19.45,0.50,2.6%,disney-springs/city-works
+2026-12-01 23:28,City Works Eatery & Pour House,Disney Springs,Smoked BBQ Ribs,Smokehouse,34.95,35.95,1.00,2.9%,disney-springs/city-works
+2026-12-01 23:28,City Works Eatery & Pour House,Disney Springs,Smoked BBQ Platter,Smokehouse,38.95,39.95,1.00,2.6%,disney-springs/city-works
+2026-12-01 23:28,City Works Eatery & Pour House,Disney Springs,Tex Mex Protein Bowl,Bowls,25.95,26.45,0.50,1.9%,disney-springs/city-works
+2026-12-01 23:28,City Works Eatery & Pour House,Disney Springs,Thai Chili Noodle Bowl,Bowls,20.45,20.95,0.50,2.4%,disney-springs/city-works
+2026-12-01 23:28,City Works Eatery & Pour House,Disney Springs,Steak Bowl*,Bowls,28.95,29.45,0.50,1.7%,disney-springs/city-works
+2026-12-01 23:28,City Works Eatery & Pour House,Disney Springs,Ice Cream Sundae,Kids,5.95,11.95,6.00,100.8%,disney-springs/city-works
+2026-12-01 23:28,City Works Eatery & Pour House,Disney Springs,PB Snickers Pie,Dessert,12.45,12.95,0.50,4.0%,disney-springs/city-works
+2026-12-01 23:28,City Works Eatery & Pour House,Disney Springs,Campfire Fried Ice Cream,Dessert,12.45,12.95,0.50,4.0%,disney-springs/city-works
+2026-12-01 23:28,City Works Eatery & Pour House,Disney Springs,Baked Cookie,Dessert,12.45,12.95,0.50,4.0%,disney-springs/city-works

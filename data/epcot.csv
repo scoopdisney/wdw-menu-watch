@@ -35,6 +35,7 @@ Pulled,Restaurant,Park,Item,Category,MealPeriods,Description,Price,Source
 2026-12-01,Connections Café,EPCOT,Teavana® Iced Matcha Green Tea Latte – Grande,Tea & Refreshment,Coffee – Bakery,,5.95,epcot/connections-cafe
 2026-12-01,Connections Café,EPCOT,Iced Banana Bread Matcha Tea Latte - Grande,Tea & Refreshment,Coffee – Bakery,,6.95,epcot/connections-cafe
 2026-12-01,Connections Café,EPCOT,Iced Pumpkin Cream Chai Latte - Grande,Tea & Refreshment,Coffee – Bakery,,6.75,epcot/connections-cafe
+2026-12-01,Connections Café,EPCOT,Iced Snowcap Marshmallow Hot Chocolate - Grande,Seasonal Offerings,Coffee – Bakery,,5.95,epcot/connections-cafe
 2026-12-01,Connections Café,EPCOT,Caramel Protein Matcha Latte - Grande,Seasonal Offerings,Coffee – Bakery,,6.95,epcot/connections-cafe
 2026-12-01,Connections Café,EPCOT,Pistachio Crème Cold Brew - Grande,Seasonal Offerings,Coffee – Bakery,,5.75,epcot/connections-cafe
 2026-12-01,Connections Café,EPCOT,Iced Dubai Chocolate Matcha - Grande,Seasonal Offerings,Coffee – Bakery,,6.75,epcot/connections-cafe
@@ -52,11 +53,13 @@ Pulled,Restaurant,Park,Item,Category,MealPeriods,Description,Price,Source
 2026-12-01,Connections Café,EPCOT,Liege Waffle,Pastries,Coffee – Bakery,,4.49,epcot/connections-cafe
 2026-12-01,Connections Café,EPCOT,Pumpkin Cream Cheese Muffin,Pastries,Coffee – Bakery,,4.99,epcot/connections-cafe
 2026-12-01,Connections Café,EPCOT,Assorted Pastries,Pastries,Coffee – Bakery,,7.49,epcot/connections-cafe
+2026-12-01,Connections Café,EPCOT,Cranberry Bliss Bar,Pastries,Coffee – Bakery,,4.45,epcot/connections-cafe
+2026-12-01,Connections Café,EPCOT,Sugar Plum Cheese Danish,Pastries,Coffee – Bakery,,5.25,epcot/connections-cafe
+2026-12-01,Connections Café,EPCOT,Bearista Cake Pop,Pastries,Coffee – Bakery,,3.45,epcot/connections-cafe
 2026-12-01,Connections Eatery,EPCOT,Sausage Pizza,Festival of the Holidays Offerings,Lunch And Dinner,"with Peppers, Onions, and Calabrian Honey",12.99,epcot/connections-eatery
 2026-12-01,Connections Eatery,EPCOT,Mistletoe Margarita,Festival of the Holidays Offerings with Alcohol,Lunch And Dinner,"Teremana Blanco Tequila, Lime Juice, Agave, and Grand Marnier Liqueur with Coconut Milk garnished with Cranberries and Rosemary",17.00,epcot/connections-eatery
 2026-12-01,Connections Eatery,EPCOT,Stitch Christmas Tree Sipper,Holiday Exclusive Souvenirs,Lunch And Dinner,"Includes any Fountain Beverage at time of purchase. Limit two (2) per person, per transaction. Available while supplies last.",22.99,epcot/connections-eatery
 2026-12-01,Connections Eatery,EPCOT,Holiday Chip 'n Dale Candy Cane Straw Clip,Holiday Exclusive Souvenirs,Lunch And Dinner,"Includes any Fountain Beverage at time of purchase. Limit two (2) per person, per transaction. Available while supplies last.",13.48,epcot/connections-eatery
-2026-12-01,Connections Eatery,EPCOT,Annual Passholder Tumbler,Annual Passholder Exclusive,Lunch And Dinner,Served with choice of Fountain Beverage. Not valid for refills.,14.79,epcot/connections-eatery
 2026-12-01,Connections Eatery,EPCOT,American Classic Cheeseburger,Burgers and Chicken,Lunch And Dinner,"Gourmet Beef Blend, Lettuce, Pickle, Tomato, Applewood-smoked Bacon, Cheddar",14.99,epcot/connections-eatery
 2026-12-01,Connections Eatery,EPCOT,Fried Chicken Sandwich,Burgers and Chicken,Lunch And Dinner,Pickles and Zesty Sauce,13.99,epcot/connections-eatery
 2026-12-01,Connections Eatery,EPCOT,House-made Pepperoni Pizza,Pizza,Lunch And Dinner,,12.49,epcot/connections-eatery
@@ -1257,17 +1260,15 @@ Pulled,Restaurant,Park,Item,Category,MealPeriods,Description,Price,Source
 2026-12-01,Tutto Gusto Wine Cellar,EPCOT,Soppressata,Taglieri,Bar – Lounge,,15.00,epcot/tutto-gusto-wine-cellar
 2026-12-01,Tutto Gusto Wine Cellar,EPCOT,"Prosciutto di Parma, Parma Ham",Taglieri,Bar – Lounge,,18.00,epcot/tutto-gusto-wine-cellar
 2026-12-01,Tutto Gusto Wine Cellar,EPCOT,"L'Alpine: Asiago, Gorgonzola, Tartufo Cheese",Taglieri,Bar – Lounge,,22.00,epcot/tutto-gusto-wine-cellar
-2026-12-01,Tutto Gusto Wine Cellar,EPCOT,Italian Sangria,Cocktails,Bar – Lounge,"Cabernet Terre di Bacco, rum, fruit juice",16.00,epcot/tutto-gusto-wine-cellar
-2026-12-01,Tutto Gusto Wine Cellar,EPCOT,White Wine Spritzer,Cocktails,Bar – Lounge,A splash of sparkling mineral water with a lemon twist,12.00,epcot/tutto-gusto-wine-cellar
-2026-12-01,Tutto Gusto Wine Cellar,EPCOT,Italicus Spritz,Cocktails,Bar – Lounge,"Italicus Rosolio di Bergamotto, prosecco, Cerignola Olive",20.00,epcot/tutto-gusto-wine-cellar
-2026-12-01,Tutto Gusto Wine Cellar,EPCOT,Bellini,Cocktails,Bar – Lounge,"Peach purée, prosecco",16.00,epcot/tutto-gusto-wine-cellar
 2026-12-01,Tutto Gusto Wine Cellar,EPCOT,Italian Margarita,Cocktails,Bar – Lounge,"Tequila, Limoncello, fresh lime juice",18.00,epcot/tutto-gusto-wine-cellar
 2026-12-01,Tutto Gusto Wine Cellar,EPCOT,Italian Martini,Cocktails,Bar – Lounge,"Citrus vodka, limoncello, triple sec, lemon juice, sour mix",18.00,epcot/tutto-gusto-wine-cellar
+2026-12-01,Tutto Gusto Wine Cellar,EPCOT,Stubborn Mule,Cocktails,Bar – Lounge,"Fiorente elderflower liqueur, Luxardo Aperitivo, ginger beer, lime juice",18.00,epcot/tutto-gusto-wine-cellar
 2026-12-01,Tutto Gusto Wine Cellar,EPCOT,Espresso Martini,Cocktails,Bar – Lounge,"Vanilla vodka, coffee liqueur, Italian espresso",18.00,epcot/tutto-gusto-wine-cellar
-2026-12-01,Tutto Gusto Wine Cellar,EPCOT,Martini Your Way,Cocktails,Bar – Lounge,Up or on the rocks,20.00,epcot/tutto-gusto-wine-cellar
-2026-12-01,Tutto Gusto Wine Cellar,EPCOT,Aperol Spritz,Cocktails,Bar – Lounge,"Aperol, prosecco, splash of sparkling mineral water",16.00,epcot/tutto-gusto-wine-cellar
-2026-12-01,Tutto Gusto Wine Cellar,EPCOT,Negroni,Cocktails,Bar – Lounge,"Gin, campari, sweet vermouth, orange twist",18.00,epcot/tutto-gusto-wine-cellar
-2026-12-01,Tutto Gusto Wine Cellar,EPCOT,Italian Mule,Cocktails,Bar – Lounge,"Wild Sardinia vodka, ginger beer, lime twist",17.00,epcot/tutto-gusto-wine-cellar
+2026-12-01,Tutto Gusto Wine Cellar,EPCOT,Pomegranate Cosmopolitan,Cocktails,Bar – Lounge,"Citrus vodka, triple sec, pomegranate juice",17.00,epcot/tutto-gusto-wine-cellar
+2026-12-01,Tutto Gusto Wine Cellar,EPCOT,Italian Sangria,Cocktails,Bar – Lounge,"Cabernet Terre di Bacco, rum, fruit juice",16.00,epcot/tutto-gusto-wine-cellar
+2026-12-01,Tutto Gusto Wine Cellar,EPCOT,Sicilian Iced Tea,Cocktails,Bar – Lounge,"Amaro Averna, Orangecello, lemon juice",17.00,epcot/tutto-gusto-wine-cellar
+2026-12-01,Tutto Gusto Wine Cellar,EPCOT,Americano,Cocktails,Bar – Lounge,"Campari, sweet vermouth, club soda, orange twist",17.00,epcot/tutto-gusto-wine-cellar
+2026-12-01,Tutto Gusto Wine Cellar,EPCOT,Limoncello Flight,Cocktails,Bar – Lounge,Regular | Blood Orange | Pistachio,24.00,epcot/tutto-gusto-wine-cellar
 2026-12-01,Tutto Gusto Wine Cellar,EPCOT,Fabrizia Sicilian,Limoncello,Bar – Lounge,"Lemony flavor, very fragrant",14.00,epcot/tutto-gusto-wine-cellar
 2026-12-01,Tutto Gusto Wine Cellar,EPCOT,Fabrizia Crema Di,Limoncello,Bar – Lounge,"Sicilian limoncello, touch of cream",14.00,epcot/tutto-gusto-wine-cellar
 2026-12-01,Tutto Gusto Wine Cellar,EPCOT,Fabrizia Crema di Pistacchio,Limoncello,Bar – Lounge,creamy liqueur made with toasted pistachio,14.00,epcot/tutto-gusto-wine-cellar
@@ -1294,43 +1295,43 @@ Pulled,Restaurant,Park,Item,Category,MealPeriods,Description,Price,Source
 2026-12-01,Tutto Gusto Wine Cellar,EPCOT,"Nero D'Avola, Stemmari, 2019",Vini Rossi,Bar – Lounge,,15.00,epcot/tutto-gusto-wine-cellar
 2026-12-01,Tutto Gusto Wine Cellar,EPCOT,"Chianti Classico, Vescine Capotondo, 2016",Vini Rossi,Bar – Lounge,,16.00,epcot/tutto-gusto-wine-cellar
 2026-12-01,Tutto Gusto Wine Cellar,EPCOT,"Langhe Nebbiolo, Terre Di Bacco, 2018",Vini Rossi,Bar – Lounge,,14.00,epcot/tutto-gusto-wine-cellar
-2026-12-01,Tutto Gusto Wine Cellar,EPCOT,"Le Difese, Tenuta San Guido",Vini Rossi,Bar – Lounge,,41.00,epcot/tutto-gusto-wine-cellar
+2026-12-01,Tutto Gusto Wine Cellar,EPCOT,"Le Difese, Tenuta San Guido",Vini Rossi,Bar – Lounge,,150.00,epcot/tutto-gusto-wine-cellar
 2026-12-01,Tutto Gusto Wine Cellar,EPCOT,"Guidalberto, Tenuta San Guido",Vini Rossi,Bar – Lounge,,62.00,epcot/tutto-gusto-wine-cellar
 2026-12-01,Tutto Gusto Wine Cellar,EPCOT,Under a Tuscan Sun,Wine Flights,Bar – Lounge,Chianti Terre di Bacco | Tageto Donna Olimpia | Tre Brancaia,26.00,epcot/tutto-gusto-wine-cellar
 2026-12-01,Tutto Gusto Wine Cellar,EPCOT,Crisp Italian Whites,Wine Flights,Bar – Lounge,Sauvignon Terre di Bacco | Pecorino Il Feuduccio | Gavi Batasiolo,22.00,epcot/tutto-gusto-wine-cellar
 2026-12-01,Tutto Gusto Wine Cellar,EPCOT,From the Hills of Piemonte,Wine Flights,Bar – Lounge,Gavi Batasiolo | Dolcetto d’Alba Batasiolo | Langhe Nebbiolo Terre di Bacco,26.00,epcot/tutto-gusto-wine-cellar
-2026-12-01,Tutto Italia Ristorante,EPCOT,Polipo Grigliato,Antipasti,Lunch; Dinner,"Grilled Mediterranean octopus, potatoes, pancetta, Calabrian chili, caperberry, parsley, lemon, extra virgin olive oil",24.00,epcot/tutto-italia-ristorante
+2026-12-01,Tutto Italia Ristorante,EPCOT,Polipo Grigliato,Antipasti,Lunch; Dinner,"Grilled Mediterranean octopus, potatoes, pancetta, Calabrian chili, caperberry, parsley, lemon, extra virgin olive oil",25.00,epcot/tutto-italia-ristorante
 2026-12-01,Tutto Italia Ristorante,EPCOT,Calamari Fritti,Antipasti,Lunch; Dinner,served with Marinara Piccante,23.00,epcot/tutto-italia-ristorante
 2026-12-01,Tutto Italia Ristorante,EPCOT,Caesar Salad,Antipasti,Lunch; Dinner,"Romaine lettuce, olive crostini, cherry tomatoes, shaved Grana Padano DOP",18.00,epcot/tutto-italia-ristorante
 2026-12-01,Tutto Italia Ristorante,EPCOT,Fior di Latte Caprese,Antipasti,Lunch; Dinner,"Red and yellow grape tomato salad, balsamic emulsion, extra virgin olive oil",18.00,epcot/tutto-italia-ristorante
 2026-12-01,Tutto Italia Ristorante,EPCOT,Insalata Mista,Antipasti,Lunch; Dinner,"Mixed Greens, endive, arugula, radicchio, frisée, white asparagus, radish and balsamic vinaigrette",15.00,epcot/tutto-italia-ristorante
-2026-12-01,Tutto Italia Ristorante,EPCOT,Carpaccio di Manzo*,Antipasti,Lunch; Dinner,"Charred Wagyu beef, Arugula, Parmesan Cheese and Lemon Dressing",24.00,epcot/tutto-italia-ristorante
+2026-12-01,Tutto Italia Ristorante,EPCOT,Carpaccio di Manzo*,Antipasti,Lunch; Dinner,"Charred Wagyu beef, Arugula, Parmesan Cheese and Lemon Dressing",27.00,epcot/tutto-italia-ristorante
 2026-12-01,Tutto Italia Ristorante,EPCOT,Tortino di Melanzane,Antipasti,Lunch; Dinner,"Baked eggplant parmigiana, pomodoro, mozzarella, parmesan",19.00,epcot/tutto-italia-ristorante
-2026-12-01,Tutto Italia Ristorante,EPCOT,Prosciutto di Parma,Antipasti,Lunch; Dinner,"Parma ham, melon carpaccio",20.00,epcot/tutto-italia-ristorante
+2026-12-01,Tutto Italia Ristorante,EPCOT,Prosciutto di Parma,Antipasti,Lunch; Dinner,"Parma ham, melon carpaccio",21.00,epcot/tutto-italia-ristorante
 2026-12-01,Tutto Italia Ristorante,EPCOT,Pasta E Fagioli,Antipasti,Lunch; Dinner,"Cannellini bean soup, ham and Gragnano pasta mista",10.00,epcot/tutto-italia-ristorante
-2026-12-01,Tutto Italia Ristorante,EPCOT,Tagliere,Antipasti,Lunch; Dinner,"Serves two people. Prosciutto di Parma, Salame, Capocollo, Pecorino Tartufato, Asiago, Gorgonzola, Fontina, Artichoke, Cerignola Olive and Grissini",45.00,epcot/tutto-italia-ristorante
+2026-12-01,Tutto Italia Ristorante,EPCOT,Tagliere,Antipasti,Lunch; Dinner,"Serves two people. Prosciutto di Parma, Salame, Capocollo, Pecorino Tartufato, Asiago, Gorgonzola, Fontina, Artichoke, Cerignola Olive and Grissini",46.00,epcot/tutto-italia-ristorante
 2026-12-01,Tutto Italia Ristorante,EPCOT,Salmone*,Secondi,Lunch; Dinner,"Grilled filet of Salmon, Cannellini, Salsa Fresca, Tomatoes, Capers, Olives and Anchovies",37.00,epcot/tutto-italia-ristorante
-2026-12-01,Tutto Italia Ristorante,EPCOT,Bistecca*,Secondi,Lunch; Dinner,"12 oz. grilled NY strip steak, Chianti and Balsamic-glazed Cipollini Onions",47.00,epcot/tutto-italia-ristorante
-2026-12-01,Tutto Italia Ristorante,EPCOT,Pesce Spada*,Secondi,Lunch; Dinner,"Grilled Swordfish, crushed potatoes, Scillian tomato pesto and piccata sauce",36.00,epcot/tutto-italia-ristorante
+2026-12-01,Tutto Italia Ristorante,EPCOT,Bistecca*,Secondi,Lunch; Dinner,"Grilled 12 oz. NY strip steak, balsamic butter, crispy potatoes, green beans",52.00,epcot/tutto-italia-ristorante
+2026-12-01,Tutto Italia Ristorante,EPCOT,Pesce Spada*,Secondi,Lunch; Dinner,"Grilled Swordfish, crushed potatoes, Scillian tomato pesto and piccata sauce",37.00,epcot/tutto-italia-ristorante
 2026-12-01,Tutto Italia Ristorante,EPCOT,Parmigiana,Secondi,Lunch; Dinner,"Breaded chicken breast, mozzarella, parmesan, fresh spaghetti and tomato sauce",34.00,epcot/tutto-italia-ristorante
-2026-12-01,Tutto Italia Ristorante,EPCOT,Mare e Monti,Secondi,Lunch; Dinner,"Slow braised chuck short rib, Maine lobster ravioli, rosemary butter",52.00,epcot/tutto-italia-ristorante
-2026-12-01,Tutto Italia Ristorante,EPCOT,Fettuccine,Pasta,Lunch; Dinner,Creamy Alfredo Sauce,26.00,epcot/tutto-italia-ristorante
-2026-12-01,Tutto Italia Ristorante,EPCOT,Lasagne alla Bolognese,Pasta,Lunch; Dinner,"Traditional Emilia-Romagna preparation with beef and pork ragù, béchamel, parmesan",29.00,epcot/tutto-italia-ristorante
+2026-12-01,Tutto Italia Ristorante,EPCOT,Mare e Monti,Secondi,Lunch; Dinner,"Slow braised chuck short rib, Maine lobster ravioli, rosemary butter",53.00,epcot/tutto-italia-ristorante
+2026-12-01,Tutto Italia Ristorante,EPCOT,Fettuccine,Pasta,Lunch; Dinner,Creamy Alfredo Sauce,28.00,epcot/tutto-italia-ristorante
+2026-12-01,Tutto Italia Ristorante,EPCOT,Lasagne alla Bolognese,Pasta,Lunch; Dinner,"Traditional Emilia-Romagna preparation with beef and pork ragù, béchamel, parmesan",30.00,epcot/tutto-italia-ristorante
 2026-12-01,Tutto Italia Ristorante,EPCOT,Spaghetti,Pasta,Lunch; Dinner,"Beef and pork meatballs, pomodoro sauce",29.00,epcot/tutto-italia-ristorante
-2026-12-01,Tutto Italia Ristorante,EPCOT,Gnocchi Sorrentina,Pasta,Lunch; Dinner,"Potato dumplings, roasted tomatoes, pomodoro sauce, burrata cheese",29.00,epcot/tutto-italia-ristorante
+2026-12-01,Tutto Italia Ristorante,EPCOT,Gnocchi Sorrentina,Pasta,Lunch; Dinner,"Potato dumplings, roasted tomatoes, pomodoro sauce, burrata cheese",30.00,epcot/tutto-italia-ristorante
 2026-12-01,Tutto Italia Ristorante,EPCOT,Tutto Risotto,Pasta,Lunch; Dinner,Chef's seasonal creation,40.00,epcot/tutto-italia-ristorante
-2026-12-01,Tutto Italia Ristorante,EPCOT,Spaghetti,Contorni (Sides),Lunch; Dinner,"Plain, butter, pomodoro or cream sauce",8.00,epcot/tutto-italia-ristorante
-2026-12-01,Tutto Italia Ristorante,EPCOT,Crispy Potatoes,Contorni (Sides),Lunch; Dinner,,8.00,epcot/tutto-italia-ristorante
-2026-12-01,Tutto Italia Ristorante,EPCOT,Green Beans,Contorni (Sides),Lunch; Dinner,,8.00,epcot/tutto-italia-ristorante
-2026-12-01,Tutto Italia Ristorante,EPCOT,Mushrooms,Contorni (Sides),Lunch; Dinner,,8.00,epcot/tutto-italia-ristorante
+2026-12-01,Tutto Italia Ristorante,EPCOT,Spaghetti,Contorni (Sides),Lunch; Dinner,"Plain, butter, pomodoro or cream sauce",9.00,epcot/tutto-italia-ristorante
+2026-12-01,Tutto Italia Ristorante,EPCOT,Crispy Potatoes,Contorni (Sides),Lunch; Dinner,,9.00,epcot/tutto-italia-ristorante
+2026-12-01,Tutto Italia Ristorante,EPCOT,Green Beans,Contorni (Sides),Lunch; Dinner,,9.00,epcot/tutto-italia-ristorante
+2026-12-01,Tutto Italia Ristorante,EPCOT,Mushrooms,Contorni (Sides),Lunch; Dinner,,9.00,epcot/tutto-italia-ristorante
 2026-12-01,Tutto Italia Ristorante,EPCOT,Meatballs in Pomodoro Sauce,Contorni (Sides),Lunch; Dinner,,9.00,epcot/tutto-italia-ristorante
 2026-12-01,Tutto Italia Ristorante,EPCOT,Grilled Chicken Breast,Contorni (Sides),Lunch; Dinner,,9.00,epcot/tutto-italia-ristorante
 2026-12-01,Tutto Italia Ristorante,EPCOT,Oishii Shrimp (4),Contorni (Sides),Lunch; Dinner,,15.00,epcot/tutto-italia-ristorante
-2026-12-01,Tutto Italia Ristorante,EPCOT,Mozzarella Sticks,Kids' Entrées,Lunch; Dinner,with Marinara sauce,11.00,epcot/tutto-italia-ristorante
-2026-12-01,Tutto Italia Ristorante,EPCOT,Spaghetti,Kids' Entrées,Lunch; Dinner,with tomato sauce and Beef & Pork meatballs.,11.00,epcot/tutto-italia-ristorante
-2026-12-01,Tutto Italia Ristorante,EPCOT,Chicken Tenders,Kids' Entrées,Lunch; Dinner,with green beans,11.00,epcot/tutto-italia-ristorante
-2026-12-01,Tutto Italia Ristorante,EPCOT,Cheese or Pepperoni Pizza,Kids' Entrées,Lunch; Dinner,,11.00,epcot/tutto-italia-ristorante
-2026-12-01,Tutto Italia Ristorante,EPCOT,Green Beans,Kids' Entrées,Lunch; Dinner,,8.00,epcot/tutto-italia-ristorante
+2026-12-01,Tutto Italia Ristorante,EPCOT,Mozzarella Sticks,Kids' Entrées,Lunch; Dinner,with Marinara sauce,12.00,epcot/tutto-italia-ristorante
+2026-12-01,Tutto Italia Ristorante,EPCOT,Spaghetti,Kids' Entrées,Lunch; Dinner,with tomato sauce and Beef & Pork meatballs.,12.00,epcot/tutto-italia-ristorante
+2026-12-01,Tutto Italia Ristorante,EPCOT,Chicken Tenders,Kids' Entrées,Lunch; Dinner,with green beans,12.00,epcot/tutto-italia-ristorante
+2026-12-01,Tutto Italia Ristorante,EPCOT,Cheese or Pepperoni Pizza,Kids' Entrées,Lunch; Dinner,,12.00,epcot/tutto-italia-ristorante
+2026-12-01,Tutto Italia Ristorante,EPCOT,Green Beans,Kids' Entrées,Lunch; Dinner,,9.00,epcot/tutto-italia-ristorante
 2026-12-01,Tutto Italia Ristorante,EPCOT,Pink Italian Lemonade,Kids' Beverages,Lunch; Dinner,served with a Glow Cube and a candy straw,11.00,epcot/tutto-italia-ristorante
 2026-12-01,Tutto Italia Ristorante,EPCOT,Lemonade,Kids' Beverages,Lunch; Dinner,Add a Glow Cube for $5 | Add a Candy Straw for $2,7.00,epcot/tutto-italia-ristorante
 2026-12-01,Tutto Italia Ristorante,EPCOT,Shirley Temple,Kids' Beverages,Lunch; Dinner,Add a Glow Cube for $5 | Add a Candy Straw for $2,5.00,epcot/tutto-italia-ristorante
@@ -1342,43 +1343,46 @@ Pulled,Restaurant,Park,Item,Category,MealPeriods,Description,Price,Source
 2026-12-01,Tutto Italia Ristorante,EPCOT,Torta di Genovese,Dolci,Lunch; Dinner,Praline chocolate mousse and candied hazelnuts,14.00,epcot/tutto-italia-ristorante
 2026-12-01,Tutto Italia Ristorante,EPCOT,Limoncello Float (21+),Dolci,Lunch; Dinner,Sicilian limoncello over homemade limocello gelato and fresh strawberry (menu offering contains alcohol),19.00,epcot/tutto-italia-ristorante
 2026-12-01,Tutto Italia Ristorante,EPCOT,Gelati e Sorbetti,Dolci,Lunch; Dinner,"Choice of one – chocolate, vanilla, strawberry, or lemon",12.00,epcot/tutto-italia-ristorante
-2026-12-01,Tutto Italia Ristorante,EPCOT,Cipriani Carciofo,Birra,Lunch; Dinner,First & only artichoke beer in the USA,16.00,epcot/tutto-italia-ristorante
-2026-12-01,Tutto Italia Ristorante,EPCOT,Peroni,Birra,Lunch; Dinner,,39.00,epcot/tutto-italia-ristorante
+2026-12-01,Tutto Italia Ristorante,EPCOT,Peroni,Birra,Lunch; Dinner,,40.00,epcot/tutto-italia-ristorante
+2026-12-01,Tutto Italia Ristorante,EPCOT,Sorsi d'Oro,Birra,Lunch; Dinner,Italian pilsner specially brewed for Tutto Gusto,14.00,epcot/tutto-italia-ristorante
+2026-12-01,Tutto Italia Ristorante,EPCOT,Peroni Zero,Birra,Lunch; Dinner,,15.00,epcot/tutto-italia-ristorante
+2026-12-01,Tutto Italia Ristorante,EPCOT,Bud Light,Birra,Lunch; Dinner,,29.00,epcot/tutto-italia-ristorante
 2026-12-01,Tutto Italia Ristorante,EPCOT,Michelob Ultra,Birra,Lunch; Dinner,,35.00,epcot/tutto-italia-ristorante
-2026-12-01,Tutto Italia Ristorante,EPCOT,Bud Light,Birra,Lunch; Dinner,,28.00,epcot/tutto-italia-ristorante
 2026-12-01,Tutto Italia Ristorante,EPCOT,Blue Moon,Birra,Lunch; Dinner,,43.00,epcot/tutto-italia-ristorante
-2026-12-01,Tutto Italia Ristorante,EPCOT,"Prosecco, Terre Di Bacco, Glera NV",Vino,Lunch; Dinner,,52.00,epcot/tutto-italia-ristorante
-2026-12-01,Tutto Italia Ristorante,EPCOT,"Rosa Regale, Spumante Dolci Banfi, Brachetto NV",Vino,Lunch; Dinner,,64.00,epcot/tutto-italia-ristorante
+2026-12-01,Tutto Italia Ristorante,EPCOT,"Prosecco, Terre Di Bacco, Glera NV",Vino,Lunch; Dinner,,55.00,epcot/tutto-italia-ristorante
+2026-12-01,Tutto Italia Ristorante,EPCOT,"Rosa Regale, Spumante Dolci Banfi, Brachetto NV",Vino,Lunch; Dinner,,66.00,epcot/tutto-italia-ristorante
 2026-12-01,Tutto Italia Ristorante,EPCOT,"Moscato, Batasiolo, Moscato NV",Vino,Lunch; Dinner,,52.00,epcot/tutto-italia-ristorante
 2026-12-01,Tutto Italia Ristorante,EPCOT,"Brachetto, Batasiolo, Spumante, Brachetto NV",Vino,Lunch; Dinner,,74.00,epcot/tutto-italia-ristorante
-2026-12-01,Tutto Italia Ristorante,EPCOT,"Pinot Grigio, Terre di Bacco",Vino,Lunch; Dinner,,45.00,epcot/tutto-italia-ristorante
-2026-12-01,Tutto Italia Ristorante,EPCOT,"Gavi, Batasiolo, Cortese",Vino,Lunch; Dinner,,62.00,epcot/tutto-italia-ristorante
-2026-12-01,Tutto Italia Ristorante,EPCOT,"Pecorino, Il Feuduccio",Vino,Lunch; Dinner,,72.00,epcot/tutto-italia-ristorante
-2026-12-01,Tutto Italia Ristorante,EPCOT,"Sauvignon Blanc, Terre di Bacco",Vino,Lunch; Dinner,,59.00,epcot/tutto-italia-ristorante
+2026-12-01,Tutto Italia Ristorante,EPCOT,"Pinot Grigio, Terre di Bacco",Vino,Lunch; Dinner,,46.00,epcot/tutto-italia-ristorante
+2026-12-01,Tutto Italia Ristorante,EPCOT,"Gavi, Batasiolo, Cortese",Vino,Lunch; Dinner,,64.00,epcot/tutto-italia-ristorante
+2026-12-01,Tutto Italia Ristorante,EPCOT,"Pecorino, Il Feuduccio",Vino,Lunch; Dinner,,75.00,epcot/tutto-italia-ristorante
+2026-12-01,Tutto Italia Ristorante,EPCOT,"Sauvignon Blanc, Pighin",Vino,Lunch; Dinner,,67.00,epcot/tutto-italia-ristorante
 2026-12-01,Tutto Italia Ristorante,EPCOT,"Verdicchio Dei Castelli Di Jesi, Marchetti",Vino,Lunch; Dinner,,63.00,epcot/tutto-italia-ristorante
-2026-12-01,Tutto Italia Ristorante,EPCOT,"Soave Classico Superiore, Pieropan",Vino,Lunch; Dinner,,61.00,epcot/tutto-italia-ristorante
-2026-12-01,Tutto Italia Ristorante,EPCOT,"Chardonnay, Batasiolo",Vino,Lunch; Dinner,,63.00,epcot/tutto-italia-ristorante
-2026-12-01,Tutto Italia Ristorante,EPCOT,"Centine Rosé, Banfi",Vino,Lunch; Dinner,,52.00,epcot/tutto-italia-ristorante
-2026-12-01,Tutto Italia Ristorante,EPCOT,"Chianti, Terre Di Bacco",Vino,Lunch; Dinner,,45.00,epcot/tutto-italia-ristorante
-2026-12-01,Tutto Italia Ristorante,EPCOT,"Chianti Classico, Vescine Capotondo",Vino,Lunch; Dinner,,65.00,epcot/tutto-italia-ristorante
-2026-12-01,Tutto Italia Ristorante,EPCOT,"Chianti Classico Riserva, Vescine",Vino,Lunch; Dinner,,104.00,epcot/tutto-italia-ristorante
+2026-12-01,Tutto Italia Ristorante,EPCOT,"Soave Classico Superiore, Pieropan",Vino,Lunch; Dinner,,66.00,epcot/tutto-italia-ristorante
+2026-12-01,Tutto Italia Ristorante,EPCOT,"Chardonnay, Nozelle Le Bruniche",Vino,Lunch; Dinner,,66.00,epcot/tutto-italia-ristorante
+2026-12-01,Tutto Italia Ristorante,EPCOT,"Centine Rosé, Banfi",Vino,Lunch; Dinner,,66.00,epcot/tutto-italia-ristorante
+2026-12-01,Tutto Italia Ristorante,EPCOT,"Chianti, Terre Di Bacco",Vino,Lunch; Dinner,,46.00,epcot/tutto-italia-ristorante
+2026-12-01,Tutto Italia Ristorante,EPCOT,"Chianti Classico, Vescine Capotondo",Vino,Lunch; Dinner,,69.00,epcot/tutto-italia-ristorante
+2026-12-01,Tutto Italia Ristorante,EPCOT,"Chianti Classico Riserva, Vescine",Vino,Lunch; Dinner,,108.00,epcot/tutto-italia-ristorante
 2026-12-01,Tutto Italia Ristorante,EPCOT,"Dolcetto D'Alba, Batasiolo",Vino,Lunch; Dinner,,65.00,epcot/tutto-italia-ristorante
-2026-12-01,Tutto Italia Ristorante,EPCOT,"Pinot Nero, Lavis",Vino,Lunch; Dinner,,59.00,epcot/tutto-italia-ristorante
-2026-12-01,Tutto Italia Ristorante,EPCOT,"Valpolicella, Allegrini",Vino,Lunch; Dinner,,69.00,epcot/tutto-italia-ristorante
+2026-12-01,Tutto Italia Ristorante,EPCOT,"Pinot Nero, Lavis",Vino,Lunch; Dinner,,60.00,epcot/tutto-italia-ristorante
+2026-12-01,Tutto Italia Ristorante,EPCOT,"Valpolicella, Allegrini",Vino,Lunch; Dinner,,73.00,epcot/tutto-italia-ristorante
 2026-12-01,Tutto Italia Ristorante,EPCOT,"Cabernet, Terre Di Bacco",Vino,Lunch; Dinner,,52.00,epcot/tutto-italia-ristorante
-2026-12-01,Tutto Italia Ristorante,EPCOT,"Langhe Nebbiolo, Massolino",Vino,Lunch; Dinner,,95.00,epcot/tutto-italia-ristorante
+2026-12-01,Tutto Italia Ristorante,EPCOT,"Langhe Nebbiolo, Massolino",Vino,Lunch; Dinner,,98.00,epcot/tutto-italia-ristorante
 2026-12-01,Tutto Italia Ristorante,EPCOT,"Belnero, Banfi, Sangiovese",Vino,Lunch; Dinner,,104.00,epcot/tutto-italia-ristorante
-2026-12-01,Tutto Italia Ristorante,EPCOT,"Montepulciano D'Abruzzo, La Quercia",Vino,Lunch; Dinner,,52.00,epcot/tutto-italia-ristorante
-2026-12-01,Tutto Italia Ristorante,EPCOT,"Lucente, Luce",Vino,Lunch; Dinner,,99.00,epcot/tutto-italia-ristorante
-2026-12-01,Tutto Italia Ristorante,EPCOT,"Aglianico Riserva, La Fortezza",Vino,Lunch; Dinner,,143.00,epcot/tutto-italia-ristorante
-2026-12-01,Tutto Italia Ristorante,EPCOT,"Ali Toscana, Donna Laura",Vino,Lunch; Dinner,,65.00,epcot/tutto-italia-ristorante
+2026-12-01,Tutto Italia Ristorante,EPCOT,"Montepulciano D'Abruzzo, La Quercia",Vino,Lunch; Dinner,,55.00,epcot/tutto-italia-ristorante
+2026-12-01,Tutto Italia Ristorante,EPCOT,"Lucente, Luce",Vino,Lunch; Dinner,,103.00,epcot/tutto-italia-ristorante
+2026-12-01,Tutto Italia Ristorante,EPCOT,"Aglianico Riserva, La Fortezza",Vino,Lunch; Dinner,,138.00,epcot/tutto-italia-ristorante
+2026-12-01,Tutto Italia Ristorante,EPCOT,"Ali Toscana, Donna Laura",Vino,Lunch; Dinner,,71.00,epcot/tutto-italia-ristorante
 2026-12-01,Tutto Italia Ristorante,EPCOT,"Amarone Sartori, Corte Bra Corvina",Vino,Lunch; Dinner,,175.00,epcot/tutto-italia-ristorante
-2026-12-01,Tutto Italia Ristorante,EPCOT,"Nero D'Avola, Stemmari",Vino,Lunch; Dinner,,59.00,epcot/tutto-italia-ristorante
+2026-12-01,Tutto Italia Ristorante,EPCOT,"Nero D'Avola, Stemmari",Vino,Lunch; Dinner,,60.00,epcot/tutto-italia-ristorante
 2026-12-01,Tutto Italia Ristorante,EPCOT,"Langhe Nebbiolo, Terre Di Bacco",Vino,Lunch; Dinner,,53.00,epcot/tutto-italia-ristorante
+2026-12-01,Tutto Italia Ristorante,EPCOT,Sarti Spritz,Frizzante Cocktails,Lunch; Dinner,,18.00,epcot/tutto-italia-ristorante
+2026-12-01,Tutto Italia Ristorante,EPCOT,Aperol Spritz,Frizzante Cocktails,Lunch; Dinner,,17.00,epcot/tutto-italia-ristorante
 2026-12-01,Tutto Italia Ristorante,EPCOT,Italicus Spritz,Frizzante Cocktails,Lunch; Dinner,"Italicus Rosolio di Bergamotto, prosecco, Cerignola Olive",20.00,epcot/tutto-italia-ristorante
-2026-12-01,Tutto Italia Ristorante,EPCOT,White Wine Spritzer,Frizzante Cocktails,Lunch; Dinner,A splash of sparkling mineral water with a lemon twist,12.00,epcot/tutto-italia-ristorante
+2026-12-01,Tutto Italia Ristorante,EPCOT,Campari Spritz,Frizzante Cocktails,Lunch; Dinner,,20.00,epcot/tutto-italia-ristorante
+2026-12-01,Tutto Italia Ristorante,EPCOT,Hugo Spritz,Frizzante Cocktails,Lunch; Dinner,,17.00,epcot/tutto-italia-ristorante
 2026-12-01,Tutto Italia Ristorante,EPCOT,Bellini,Frizzante Cocktails,Lunch; Dinner,"Peach purée, prosecco",16.00,epcot/tutto-italia-ristorante
-2026-12-01,Tutto Italia Ristorante,EPCOT,Frizzante,Frizzante Cocktails,Lunch; Dinner,"Campari, mandarin juice, prosecco",18.00,epcot/tutto-italia-ristorante
 2026-12-01,Tutto Italia Ristorante,EPCOT,Italian Margarita,Distinctly Italian,Lunch; Dinner,"Tequila, Limoncello, fresh lime juice",18.00,epcot/tutto-italia-ristorante
 2026-12-01,Tutto Italia Ristorante,EPCOT,Italian Martini,Distinctly Italian,Lunch; Dinner,"Citrus vodka, limoncello, triple sec, lemon juice, sour mix",18.00,epcot/tutto-italia-ristorante
 2026-12-01,Tutto Italia Ristorante,EPCOT,Sardinia Mule,Distinctly Italian,Lunch; Dinner,"Wild Sardinia Vodka, ginger beer and lime juice",17.00,epcot/tutto-italia-ristorante
@@ -1391,28 +1395,28 @@ Pulled,Restaurant,Park,Item,Category,MealPeriods,Description,Price,Source
 2026-12-01,Tutto Italia Ristorante,EPCOT,Sicilian Iced Tea,Distinctly Italian,Lunch; Dinner,"Amaro Averna, Orangecello, lemon juice",17.00,epcot/tutto-italia-ristorante
 2026-12-01,Tutto Italia Ristorante,EPCOT,Red Passion,Distinctly Italian,Lunch; Dinner,"Campari, grapefruit juice",17.00,epcot/tutto-italia-ristorante
 2026-12-01,Tutto Italia Ristorante,EPCOT,Americano,Distinctly Italian,Lunch; Dinner,"Campari, sweet vermouth, club soda, orange twist",17.00,epcot/tutto-italia-ristorante
-2026-12-01,Tutto Italia Ristorante,EPCOT,Limoncello Flight,Limoncello,Lunch; Dinner,Regular | Crema | Pistachio,24.00,epcot/tutto-italia-ristorante
-2026-12-01,Tutto Italia Ristorante,EPCOT,Fabrizia,Limoncello,Lunch; Dinner,Sicilian lemons transformed in a wonderful experience,12.00,epcot/tutto-italia-ristorante
-2026-12-01,Tutto Italia Ristorante,EPCOT,Fabrizia Crema,Limoncello,Lunch; Dinner,A silky and creamy alternative spin on a classic,12.00,epcot/tutto-italia-ristorante
-2026-12-01,Tutto Italia Ristorante,EPCOT,Fabrizia Pistacchio,Limoncello,Lunch; Dinner,made with toasted Sicilian pistachios and cream,12.00,epcot/tutto-italia-ristorante
-2026-12-01,Tutto Italia Ristorante,EPCOT,Di Capri,Limoncello,Lunch; Dinner,The original recipe from Capri Island,15.00,epcot/tutto-italia-ristorante
-2026-12-01,Tutto Italia Ristorante,EPCOT,Molinari Extra,Sambuca,Lunch; Dinner,Flavored with anise and a mixture of herbs and spices,13.00,epcot/tutto-italia-ristorante
-2026-12-01,Tutto Italia Ristorante,EPCOT,Basilica Black,Sambuca,Lunch; Dinner,Elderberries and anise provide a licorice color and flavor,11.00,epcot/tutto-italia-ristorante
-2026-12-01,Tutto Italia Ristorante,EPCOT,Amaro Averna,Amari E Liquori,Lunch; Dinner,"Semi-bitter, velvety and warm on the palate with a bittersweet taste",13.00,epcot/tutto-italia-ristorante
-2026-12-01,Tutto Italia Ristorante,EPCOT,Amaro Montenegro,Amari E Liquori,Lunch; Dinner,"Orange, coriander, cherries, pekoe tea and cucumber",13.00,epcot/tutto-italia-ristorante
-2026-12-01,Tutto Italia Ristorante,EPCOT,Amaro Ramazzotti,Amari E Liquori,Lunch; Dinner,Smooth and delicate with a perfect balance of sweet and bitter,13.00,epcot/tutto-italia-ristorante
+2026-12-01,Tutto Italia Ristorante,EPCOT,Limoncello Flight,Limoncello,Lunch; Dinner,Regular | Blood Orange | Pistachio,24.00,epcot/tutto-italia-ristorante
+2026-12-01,Tutto Italia Ristorante,EPCOT,Fabrizia,Limoncello,Lunch; Dinner,Sicilian lemons transformed in a wonderful experience,14.00,epcot/tutto-italia-ristorante
+2026-12-01,Tutto Italia Ristorante,EPCOT,Fabrizia Crema,Limoncello,Lunch; Dinner,A silky and creamy alternative spin on a classic,14.00,epcot/tutto-italia-ristorante
+2026-12-01,Tutto Italia Ristorante,EPCOT,Fabrizia Pistacchio,Limoncello,Lunch; Dinner,made with toasted Sicilian pistachios and cream,14.00,epcot/tutto-italia-ristorante
+2026-12-01,Tutto Italia Ristorante,EPCOT,Di Capri,Limoncello,Lunch; Dinner,The original recipe from Capri Island,16.00,epcot/tutto-italia-ristorante
+2026-12-01,Tutto Italia Ristorante,EPCOT,Molinari Extra,Sambuca,Lunch; Dinner,Flavored with anise and a mixture of herbs and spices,14.00,epcot/tutto-italia-ristorante
+2026-12-01,Tutto Italia Ristorante,EPCOT,Basilica Black,Sambuca,Lunch; Dinner,Elderberries and anise provide a licorice color and flavor,14.00,epcot/tutto-italia-ristorante
+2026-12-01,Tutto Italia Ristorante,EPCOT,Amaro Averna,Amari E Liquori,Lunch; Dinner,"Semi-bitter, velvety and warm on the palate with a bittersweet taste",15.00,epcot/tutto-italia-ristorante
+2026-12-01,Tutto Italia Ristorante,EPCOT,Amaro Montenegro,Amari E Liquori,Lunch; Dinner,"Orange, coriander, cherries, pekoe tea and cucumber",15.00,epcot/tutto-italia-ristorante
+2026-12-01,Tutto Italia Ristorante,EPCOT,Amaro Ramazzotti,Amari E Liquori,Lunch; Dinner,Smooth and delicate with a perfect balance of sweet and bitter,15.00,epcot/tutto-italia-ristorante
 2026-12-01,Tutto Italia Ristorante,EPCOT,Caravella Orangecello,Amari E Liquori,Lunch; Dinner,Syrupy and sweet with a strong orange blossom character,13.00,epcot/tutto-italia-ristorante
-2026-12-01,Tutto Italia Ristorante,EPCOT,Cynar,Amari E Liquori,Lunch; Dinner,Artichoke liqueur,13.00,epcot/tutto-italia-ristorante
-2026-12-01,Tutto Italia Ristorante,EPCOT,Disaronno Amaretto,Amari E Liquori,Lunch; Dinner,Almond taste that reflects the essence of 17 selected herbs,15.00,epcot/tutto-italia-ristorante
-2026-12-01,Tutto Italia Ristorante,EPCOT,Frangelico Hazelnut Liqueur,Amari E Liquori,Lunch; Dinner,Toasted hazelnuts with hints of vanilla and chocolate,15.00,epcot/tutto-italia-ristorante
-2026-12-01,Tutto Italia Ristorante,EPCOT,Fernet Branca,Amari E Liquori,Lunch; Dinner,A bitter aromatic spirit made from 40+ herbs and spices,13.00,epcot/tutto-italia-ristorante
-2026-12-01,Tutto Italia Ristorante,EPCOT,Gra'it,Grappa,Lunch; Dinner,Distilled from a blend of the seven finest Italian grape pomaces and aged 12 months in Slovenian oak casks,31.00,epcot/tutto-italia-ristorante
-2026-12-01,Tutto Italia Ristorante,EPCOT,Marcati Il Bacio Delle Muse Riserva,Grappa,Lunch; Dinner,Bright golden color with notes of vanilla and red berries,16.00,epcot/tutto-italia-ristorante
-2026-12-01,Tutto Italia Ristorante,EPCOT,Marcati Di Amarone,Grappa,Lunch; Dinner,The fruit-rich pomace produces a very fruity and velvety grappa with an irresistible aroma,20.00,epcot/tutto-italia-ristorante
+2026-12-01,Tutto Italia Ristorante,EPCOT,Cynar,Amari E Liquori,Lunch; Dinner,Artichoke liqueur,15.00,epcot/tutto-italia-ristorante
+2026-12-01,Tutto Italia Ristorante,EPCOT,Disaronno Amaretto,Amari E Liquori,Lunch; Dinner,Almond taste that reflects the essence of 17 selected herbs,17.00,epcot/tutto-italia-ristorante
+2026-12-01,Tutto Italia Ristorante,EPCOT,Frangelico Hazelnut Liqueur,Amari E Liquori,Lunch; Dinner,Toasted hazelnuts with hints of vanilla and chocolate,17.00,epcot/tutto-italia-ristorante
+2026-12-01,Tutto Italia Ristorante,EPCOT,Fernet Branca,Amari E Liquori,Lunch; Dinner,A bitter aromatic spirit made from 40+ herbs and spices,14.00,epcot/tutto-italia-ristorante
+2026-12-01,Tutto Italia Ristorante,EPCOT,Grappa Barili Di Sassicaia,Grappa,Lunch; Dinner,"Rich ponace from Tenuta San Guido Sassicaia. Hints of toasted hazelnuts, peanuts and dark chocolate",45.00,epcot/tutto-italia-ristorante
+2026-12-01,Tutto Italia Ristorante,EPCOT,Gaja Grappa Sperss,Grappa,Lunch; Dinner,"Promance of Nebbiolo. Golden color. Aroma of hazelnuts, raisins, rose petals, dried herbs",45.00,epcot/tutto-italia-ristorante
 2026-12-01,Tutto Italia Ristorante,EPCOT,Nonino Il Moscato,Grappa,Lunch; Dinner,"Elegant, aromatic, soft and sensual",27.00,epcot/tutto-italia-ristorante
 2026-12-01,Tutto Italia Ristorante,EPCOT,Sweet,Marsala & Brandy,Lunch; Dinner,"Sweet, fortified, full-body wine",12.00,epcot/tutto-italia-ristorante
 2026-12-01,Tutto Italia Ristorante,EPCOT,Dry,Marsala & Brandy,Lunch; Dinner,"Dry, fortified, full-body wine",12.00,epcot/tutto-italia-ristorante
 2026-12-01,Tutto Italia Ristorante,EPCOT,Stock 84,Marsala & Brandy,Lunch; Dinner,"Smooth, mellow flavors and soft aroma with a very faint fruitness",20.00,epcot/tutto-italia-ristorante
+2026-12-01,Tutto Italia Ristorante,EPCOT,Vecchio Romagna Riserva Tre Botti,Marsala & Brandy,Lunch; Dinner,"Balanced due to the blend of the woody oak. Fruity notes, vanilla and tropical fruit",16.00,epcot/tutto-italia-ristorante
 2026-12-01,UK Beer Cart,EPCOT,Christmas Cake Coffee,Festival of the Holidays Offering ,Bar – Lounge,"Joffrey’s Coffee™, E&J Brandy, Frangelico Liqueur, Amaretto Liqueur, and Baileys Original Irish Cream Liqueur",18.00,epcot/uk-beer-cart
 2026-12-01,UK Beer Cart,EPCOT,Harp Lager Draft,Alcoholic Beverages,Bar – Lounge,,12.75,epcot/uk-beer-cart
 2026-12-01,UK Beer Cart,EPCOT,BrewDog Punk IPA,Alcoholic Beverages,Bar – Lounge,,12.75,epcot/uk-beer-cart
