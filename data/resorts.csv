@@ -1278,6 +1278,7 @@ Pulled,Restaurant,Park,Item,Category,MealPeriods,Description,Price,Source
 2026-12-04,Sanaa,Animal Kingdom Villas - Kidani Village,Fenugreek-scented Tomato Soup,Appetizers,Dinner,with seared Paneer Cheese,10.00,animal-kingdom-villas-kidani/sanaa
 2026-12-04,Sanaa,Animal Kingdom Villas - Kidani Village,Lamb Kefta,Appetizers,Dinner,"Seasoned Ground Lamb, Roasted Garlic Hummus, Crispy Spiced Chickpeas, Pear Chutney, and Papadam",16.00,animal-kingdom-villas-kidani/sanaa
 2026-12-04,Sanaa,Animal Kingdom Villas - Kidani Village,Mbavu ya Chuma*,Entrées,Dinner,"Berbere-rubbed Flat Iron Steak, Roasted Sweet Potato and Coconut Purée, Chakalaka-cured Cabbage, Coffee-Cocoa Jus",39.00,animal-kingdom-villas-kidani/sanaa
+2026-12-04,Sanaa,Animal Kingdom Villas - Kidani Village,Spice Trail Pork Tenderloin,Entrées,Dinner,"Sumac-crusted Grilled Pork Tenderloin, Pomegranate-Red Wine Reduction, Goat Cheese-Potato Purée, Pumpkin Suya, Carrots, Charred Leeks",35.00,animal-kingdom-villas-kidani/sanaa
 2026-12-04,Sanaa,Animal Kingdom Villas - Kidani Village,Allergy-Friendly Naan,Allergy-Friendly Appetizers,Dinner,"(For Gluten/Wheat, Egg, Fish/Shellfish, Milk, Peanut, and Soy Allergies)",23.00,animal-kingdom-villas-kidani/sanaa
 2026-12-04,Sanaa,Animal Kingdom Villas - Kidani Village,Mbavu ya Chuma*,Allergy-Friendly Entrées,Dinner,"Berbere-rubbed Flat Iron Steak, Roasted Sweet Potato and Coconut Purée, Chakalaka-cured Cabbage, Coffee-Cocoa Jus (For Gluten/Wheat, Egg, Fish/Shellfish, Sesame, Soy, Tree Nut Allergies)",39.00,animal-kingdom-villas-kidani/sanaa
 2026-12-04,Sanaa Lounge,Animal Kingdom Villas - Kidani Village,Fenugreek-scented Tomato Soup,Appetizers,Bar – Lounge,with seared Paneer Cheese,10.00,animal-kingdom-villas-kidani/sanaa-lounge
@@ -7923,7 +7924,6 @@ Pulled,Restaurant,Park,Item,Category,MealPeriods,Description,Price,Source
 2026-12-04,Everything POP Shopping & Dining,Pop Century Resort,Freshly Brewed Joffrey's Coffee™ Decaf,Hot Beverages,Breakfast; Lunch; Dinner,,4.99,pop-century-resort/everything-pop-dining
 2026-12-04,Everything POP Shopping & Dining,Pop Century Resort,Hot Cocoa,Hot Beverages,Breakfast; Lunch; Dinner,,4.79,pop-century-resort/everything-pop-dining
 2026-12-04,Everything POP Shopping & Dining,Pop Century Resort,Twinings® Hot Tea,Hot Beverages,Breakfast; Lunch; Dinner,,4.79,pop-century-resort/everything-pop-dining
-2026-12-04,Everything POP Shopping & Dining,Pop Century Resort,Americano,Hot Beverages,Breakfast; Lunch; Dinner,,4.99,pop-century-resort/everything-pop-dining
 2026-12-04,Everything POP Shopping & Dining,Pop Century Resort,Simply® Orange,Juice,Breakfast; Lunch; Dinner,,5.59,pop-century-resort/everything-pop-dining
 2026-12-04,Everything POP Shopping & Dining,Pop Century Resort,Minute Maid® Apple Juice,Juice,Breakfast; Lunch; Dinner,,4.59,pop-century-resort/everything-pop-dining
 2026-12-04,Everything POP Shopping & Dining,Pop Century Resort,Minute Maid® Cran-Apple Raspberry Juice,Juice,Breakfast; Lunch; Dinner,,4.29,pop-century-resort/everything-pop-dining
@@ -7943,8 +7943,9 @@ Pulled,Restaurant,Park,Item,Category,MealPeriods,Description,Price,Source
 2026-12-04,Everything POP Shopping & Dining,Pop Century Resort,vitaminwater® power-c dragonfruit,Water,Breakfast; Lunch; Dinner,,5.50,pop-century-resort/everything-pop-dining
 2026-12-04,Everything POP Shopping & Dining,Pop Century Resort,vitaminwater® zero sugar rise,Water,Breakfast; Lunch; Dinner,,5.50,pop-century-resort/everything-pop-dining
 2026-12-04,Everything POP Shopping & Dining,Pop Century Resort,Cinnamon Roll Frozen Blended Coffee,Specialty Beverages,Breakfast; Lunch; Dinner,"Joffrey’s Coffee™ Cold Brew blended with flavors of Cinnamon, Brown Sugar, Milk, and Mocha topped with Whipped Cream",6.99,pop-century-resort/everything-pop-dining
-2026-12-04,Everything POP Shopping & Dining,Pop Century Resort,Iced Chai Tea Oatmilk Latte,Specialty Beverages,Breakfast; Lunch; Dinner,,5.99,pop-century-resort/everything-pop-dining
 2026-12-04,Everything POP Shopping & Dining,Pop Century Resort,Cold Brew with Sweet Cream,Specialty Beverages,Breakfast; Lunch; Dinner,,6.29,pop-century-resort/everything-pop-dining
+2026-12-04,Everything POP Shopping & Dining,Pop Century Resort,Iced Chai Tea Oatmilk Latte,Specialty Beverages,Breakfast; Lunch; Dinner,,5.99,pop-century-resort/everything-pop-dining
+2026-12-04,Everything POP Shopping & Dining,Pop Century Resort,Americano,Specialty Beverages,Breakfast; Lunch; Dinner,,4.99,pop-century-resort/everything-pop-dining
 2026-12-04,Everything POP Shopping & Dining,Pop Century Resort,Chocolate Peanut Butter Bourbon Shake,Specialty Cocktails,Breakfast; Lunch; Dinner,"Chocolate Shake blended with Peanut Butter and Maker's Mark Bourbon topped with PB&J Sandwich, Whipped Cream, and a Cherry​",19.00,pop-century-resort/everything-pop-dining
 2026-12-04,Everything POP Shopping & Dining,Pop Century Resort,Mango Margarita,Specialty Cocktails,Breakfast; Lunch; Dinner,"Teremana Blanco Tequila, Grand Marnier, Minute Maid® Mango Puree, Lime Juice, and Agave",19.00,pop-century-resort/everything-pop-dining
 2026-12-04,Everything POP Shopping & Dining,Pop Century Resort,Old Fashioned,Specialty Cocktails,Breakfast; Lunch; Dinner,"Buffalo Trace Bourbon, Demerara Sugar, and Bitters",19.00,pop-century-resort/everything-pop-dining
