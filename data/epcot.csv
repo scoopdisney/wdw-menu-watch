@@ -97,16 +97,6 @@ Pulled,Restaurant,Park,Item,Category,MealPeriods,Description,Price,Source
 2026-12-09,Connections Eatery,EPCOT,"Hess Shirtail Creek Chardonnay, California",Wine,Lunch And Dinner,5-oz Glass of Chardonnay - Crisp acidity with notes of green apple and tropical fruit,14.00,epcot/connections-eatery
 2026-12-09,Connections Eatery,EPCOT,"Acrobat Pinot Noir, Oregon",Wine,Lunch And Dinner,"5-oz Glass of Pinot Noir - Flavors of ripe strawberry and dark chocolate, with notes of cherry, cinnamon, and vanilla on the nose",16.00,epcot/connections-eatery
 2026-12-09,Connections Eatery,EPCOT,Mango Mai Tai,Beverages with Alcohol,Lunch And Dinner,"Bacardí Superior Rum, Myers's Original Dark Rum, Orgeat (Almond), Mango, Pineapple, and Lime Juices, and Grenadine",17.00,epcot/connections-eatery
-2026-12-09,Refreshment Outpost,EPCOT,DOLE Whip® in a Cone,Desserts,Snack,"DOLE Whip® Pineapple, DOLE Whip® Raspberry, or Swirl",6.29,epcot/refreshment-outpost
-2026-12-09,Refreshment Outpost,EPCOT,Frozen Slushy,Beverages,Snack,Coca-Cola® or Minute Maid® Premium Lemonade (non-alcoholic),6.29,epcot/refreshment-outpost
-2026-12-09,Refreshment Outpost,EPCOT,Assorted Fountain Beverage - Regular,Beverages,Snack,,4.99,epcot/refreshment-outpost
-2026-12-09,Refreshment Outpost,EPCOT,Assorted Fountain Beverage - Large,Beverages,Snack,,5.59,epcot/refreshment-outpost
-2026-12-09,Refreshment Outpost,EPCOT,DASANI® Bottled Water,Beverages,Snack,,4.25,epcot/refreshment-outpost
-2026-12-09,Refreshment Outpost,EPCOT,Seasonal Beer,Alcoholic Beverages,Snack,,13.25,epcot/refreshment-outpost
-2026-12-09,Refreshment Outpost,EPCOT,"Bud Light Lager Draft, St. Louis, MO",Alcoholic Beverages,Snack,,10.75,epcot/refreshment-outpost
-2026-12-09,Refreshment Outpost,EPCOT,Mango Rum Freeze,Alcoholic Beverages,Snack,Mango Purée and STARR African Rum,17.00,epcot/refreshment-outpost
-2026-12-09,Refreshment Outpost,EPCOT,Frozen Brown Elephant,Alcoholic Beverages,Snack,Frozen Coca-Cola® with Amarula Cream Liqueur,17.00,epcot/refreshment-outpost
-2026-12-09,Refreshment Outpost,EPCOT,Outpost Lemonade,Alcoholic Beverages,Snack,Frozen Minute Maid® Lemonade and Absolut Vodka,17.00,epcot/refreshment-outpost
 2026-12-09,Refreshment Outpost,EPCOT,Spiced Shrimp Stew with Jollof Rice,Festival of the Holidays Food Offerings,Snack,,7.19,epcot/refreshment-outpost
 2026-12-09,Refreshment Outpost,EPCOT,DOLE Whip® Raspberry in a Waffle Cone,Festival of the Holidays Food Offerings,Snack,(Plant-based),6.29,epcot/refreshment-outpost
 2026-12-09,Refreshment Outpost,EPCOT,"SweetWater Brewing Company Festive Ale Winter Warmer, Atlanta, GA",Festival of the Holidays Beverages with Alcohol Offerings,Snack,,13.25,epcot/refreshment-outpost
@@ -1163,7 +1153,6 @@ Pulled,Restaurant,Park,Item,Category,MealPeriods,Description,Price,Source
 2026-12-09,Tangierine Café: Flavors of the Medina,EPCOT,"B. Nektar Spiced Poached Perry Hard Cider, Ferndale, MI",Festival of the Holidays Beverages with Alcohol Offerings,Lunch And Dinner,,6.25,epcot/tangierine-cafe
 2026-12-09,Tangierine Café: Flavors of the Medina,EPCOT,Hard Cider Flight also available,Festival of the Holidays Beverages with Alcohol Offerings,Lunch And Dinner,,13.50,epcot/tangierine-cafe
 2026-12-09,Tangierine Café: Flavors of the Medina,EPCOT,Sparkling Holiday Fig Cocktail,Festival of the Holidays Beverages with Alcohol Offerings,Lunch And Dinner,"Sparkling Wine, Kleiner Feigling Liqueur, and White Cranberry Juice",11.75,epcot/tangierine-cafe
-2026-12-09,Tangierine Café: Flavors of the Medina,EPCOT,Seasonal Hard Cider,Alcoholic Beverages,Lunch And Dinner,,13.25,epcot/tangierine-cafe
 2026-12-09,Teppan Edo,EPCOT,Edamame,Appetizers,Lunch; Dinner,"young soybean pods, served chilled",8.00,epcot/teppan-edo
 2026-12-09,Teppan Edo,EPCOT,Seared Tuna Tataki,Appetizers,Lunch; Dinner,"Lightly seared tuna, rare in center, with kombu ginger sauce and green onions",12.50,epcot/teppan-edo
 2026-12-09,Teppan Edo,EPCOT,Miso Soup,Appetizers,Lunch; Dinner,"soybean-based soup with wakame, tofu, green onion",6.50,epcot/teppan-edo
