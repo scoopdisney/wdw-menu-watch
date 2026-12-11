@@ -322,8 +322,8 @@ Pulled,Restaurant,Park,Item,Category,MealPeriods,Description,Price,Source
 2026-12-11,The Friar's Nook,Magic Kingdom,Breakfast Tot Bowl,Breakfast Entrées,Breakfast,"Topped with Scrambled Eggs, Cheese Sauce, Crumbled Bacon, and Green Onion",11.49,magic-kingdom/friars-nook
 2026-12-11,The Friar's Nook,Magic Kingdom,Barbecue Pork Tot Bowl,Entrées,Breakfast; Lunch And Dinner; Special Ticketed Event,"Topped with Cheddar, Pickles, and Cilantro",12.49,magic-kingdom/friars-nook
 2026-12-11,The Friar's Nook,Magic Kingdom,Caramel Apple Doughnuts,Sweet Bites,Breakfast; Lunch And Dinner; Special Ticketed Event,Sugar-dusted and served with Caramel Sauce,6.49,magic-kingdom/friars-nook
-2026-12-11,The Friar's Nook,Magic Kingdom,Peaches and Cream,Beverages,Breakfast; Lunch And Dinner; Special Ticketed Event,"Peach Purée blended with Lemon, Vanilla, and Oat Milk topped with Sweet Cream",6.99,magic-kingdom/friars-nook
 2026-12-11,The Friar's Nook,Magic Kingdom,Large Joffrey's™ Cold Brew Coffee with Sweet Cream,Beverages,Breakfast; Lunch And Dinner; Special Ticketed Event,,6.79,magic-kingdom/friars-nook
+2026-12-11,The Friar's Nook,Magic Kingdom,Strawberry Lemonade Slush,Beverages,Breakfast; Lunch And Dinner; Special Ticketed Event,,6.59,magic-kingdom/friars-nook
 2026-12-11,The Friar's Nook,Magic Kingdom,Joffrey's™ Cold Brew Coffee with Sweet Cream,Beverages,Breakfast; Lunch And Dinner; Special Ticketed Event,,6.29,magic-kingdom/friars-nook
 2026-12-11,The Friar's Nook,Magic Kingdom,Simply® Orange,Beverages,Breakfast; Lunch And Dinner; Special Ticketed Event,,5.29,magic-kingdom/friars-nook
 2026-12-11,The Friar's Nook,Magic Kingdom,Chocolate Milk,Beverages,Breakfast; Lunch And Dinner; Special Ticketed Event,,4.79,magic-kingdom/friars-nook
@@ -456,8 +456,8 @@ Pulled,Restaurant,Park,Item,Category,MealPeriods,Description,Price,Source
 2026-12-11,Liberty Square Market,Magic Kingdom,Mini Babybel® Snack Cheese,Snacks,Snack,,3.79,magic-kingdom/liberty-square-market
 2026-12-11,Liberty Square Market,Magic Kingdom,Cuties® Mandarin 3-pack,Snacks,Snack,,4.49,magic-kingdom/liberty-square-market
 2026-12-11,Liberty Square Market,Magic Kingdom,Pickle,Snacks,Snack,,2.79,magic-kingdom/liberty-square-market
-2026-12-11,Liberty Square Market,Magic Kingdom,Fanta® Blue Raspberry with Sweet Cream,Beverages,Snack,,6.79,magic-kingdom/liberty-square-market
-2026-12-11,Liberty Square Market,Magic Kingdom,Fanta® Wild Cherry with Sweet Cream,Beverages,Snack,,6.79,magic-kingdom/liberty-square-market
+2026-12-11,Liberty Square Market,Magic Kingdom,Fanta© Blue Raspberry Frozen Slushy,Beverages,Snack,,6.29,magic-kingdom/liberty-square-market
+2026-12-11,Liberty Square Market,Magic Kingdom,Fanta© Wild Cherry Frozen Slushy,Beverages,Snack,,6.29,magic-kingdom/liberty-square-market
 2026-12-11,Liberty Square Market,Magic Kingdom,Assorted Bottled Beverages,Beverages,Snack,"Coca-Cola®, Diet Coke®, Sprite®",5.50,magic-kingdom/liberty-square-market
 2026-12-11,Liberty Square Market,Magic Kingdom,POWERADE®,Beverages,Snack,,5.50,magic-kingdom/liberty-square-market
 2026-12-11,Liberty Square Market,Magic Kingdom,DASANI® Bottled Water,Beverages,Snack,,4.25,magic-kingdom/liberty-square-market
@@ -628,7 +628,7 @@ Pulled,Restaurant,Park,Item,Category,MealPeriods,Description,Price,Source
 2026-12-11,Pinocchio Village Haus,Magic Kingdom,Nonfat Greek Yogurt,Quick Bites,Lunch And Dinner; Special Ticketed Event,,3.19,magic-kingdom/pinocchio-village-haus
 2026-12-11,Pinocchio Village Haus,Magic Kingdom,A Cuties® Mandarin,Quick Bites,Lunch And Dinner; Special Ticketed Event,,1.99,magic-kingdom/pinocchio-village-haus
 2026-12-11,Pinocchio Village Haus,Magic Kingdom,Pinocchio Cookie Tart,Desserts,Lunch And Dinner,"Filled with Chocolate Ganache and topped with Chantilly Cream, Cookie Dough Crumbles, and a Chocolate Piece",6.29,magic-kingdom/pinocchio-village-haus
-2026-12-11,Pinocchio Village Haus,Magic Kingdom,Key Lime Dream,Specialty Beverages,Lunch And Dinner,A Frozen Blend of Minute Maid® Limeade and Key Lime topped with Sweet Cream and Graham Cracker Crumbs,6.99,magic-kingdom/pinocchio-village-haus
+2026-12-11,Pinocchio Village Haus,Magic Kingdom,Blue Raspberry Slushy,Specialty Beverages,Lunch And Dinner,,6.29,magic-kingdom/pinocchio-village-haus
 2026-12-11,Pinocchio Village Haus,Magic Kingdom,Large Joffrey's™ Cold Brew Coffee with Sweet Cream,Beverages,Lunch And Dinner; Special Ticketed Event,,6.79,magic-kingdom/pinocchio-village-haus
 2026-12-11,Pinocchio Village Haus,Magic Kingdom,Large Joffrey's™ Shakin' Jamaican with Sweet Cream,Beverages,Lunch And Dinner; Special Ticketed Event,,6.79,magic-kingdom/pinocchio-village-haus
 2026-12-11,Pinocchio Village Haus,Magic Kingdom,Joffrey's™ Cold Brew Coffee with Sweet Cream,Beverages,Lunch And Dinner; Special Ticketed Event,,6.29,magic-kingdom/pinocchio-village-haus
@@ -882,7 +882,7 @@ Pulled,Restaurant,Park,Item,Category,MealPeriods,Description,Price,Source
 2026-12-11,Astrofizz,Magic Kingdom,Outshine® Strawberry Fruit Bar,Ice Cream Novelties,Snack; Special,,5.99,magic-kingdom/astrofizz
 2026-12-11,Astrofizz,Magic Kingdom,Peppermint Bark Cola Slushy,Mickey's Very Merry Christmas Party Exclusives,Special,"Frozen Coca-Cola (R), Chocolate-Peppermint Swirl and Sweet Cream, with Chocolate Curls",6.99,magic-kingdom/astrofizz
 2026-12-11,Energy Bytes,Magic Kingdom,Blue Coconut Slushy,End of Line,Snack,"Featuring flavors of Coconut, Lemon, and Lime",6.59,magic-kingdom/energy-bytes
-2026-12-11,Energy Bytes,Magic Kingdom,Mango Heat Wave,End of Line,Snack,Frozen Mango Beverage blended with Chili-Lime Sauce,6.59,magic-kingdom/energy-bytes
+2026-12-11,Energy Bytes,Magic Kingdom,Watermelon Slushy,End of Line,Snack,with Yuzu Citrus and Ginger,6.59,magic-kingdom/energy-bytes
 2026-12-11,Energy Bytes,Magic Kingdom,Churro Overdrive,Power Cycle,Snack,"Cookies and Cream Mini Churros, Blue Sugar, and Marshmallow",8.49,magic-kingdom/energy-bytes
 2026-12-11,Energy Bytes,Magic Kingdom,Micro Bits,Power Cycle,Snack,Mixed Blue Raspberry and Orange Ice Pearls,5.99,magic-kingdom/energy-bytes
 2026-12-11,Energy Bytes,Magic Kingdom,Monster™ Energy,Sip Protocol,Snack,,5.79,magic-kingdom/energy-bytes
