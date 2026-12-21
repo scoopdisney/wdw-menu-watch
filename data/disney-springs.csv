@@ -746,32 +746,94 @@ Pulled,Restaurant,Park,Item,Category,MealPeriods,Description,Price,Source
 2026-12-21,EARL OF SANDWICH®,Disney Springs,Brownies,Desserts,Lunch And Dinner,,3.99,disney-springs/earl-of-sandwich
 2026-12-21,EARL OF SANDWICH®,Disney Springs,Brownie Bites,Desserts,Lunch And Dinner,,5.99,disney-springs/earl-of-sandwich
 2026-12-21,EARL OF SANDWICH®,Disney Springs,Brookie,Desserts,Lunch And Dinner,,3.99,disney-springs/earl-of-sandwich
-2026-12-21,The Edison,Disney Springs,Cornbread & Biscuit Basket,Shares & Nibbles,Lunch; Dinner,"house-made corn-shaped corn bread & buttermilk biscuits, seasonal jam, WhistlePig barrel-aged maple butter",14.00,disney-springs/edison
-2026-12-21,The Edison,Disney Springs,"DB ""Clothesline"" Candied Bacon",Shares & Nibbles,Lunch; Dinner,"maple, black pepper, sweet & spicy pickles",19.00,disney-springs/edison
-2026-12-21,The Edison,Disney Springs,Deviled Eggs,Shares & Nibbles,Lunch; Dinner,"cage-free, traditional, crispy potato cake, bacon, smokey paprika",15.00,disney-springs/edison
-2026-12-21,The Edison,Disney Springs,Angeled Eggs,Shares & Nibbles,Lunch; Dinner,"cage-free, traditional, potato cake, 1 oz caviar",99.00,disney-springs/edison
-2026-12-21,The Edison,Disney Springs,Buffalo Wings,Shares & Nibbles,Lunch; Dinner,"1 lb. jumbo chicken wings, classic buffalo sauce, house-made ranch",18.00,disney-springs/edison
-2026-12-21,The Edison,Disney Springs,Monumental Pretzel,Shares & Nibbles,Lunch; Dinner,"bavarian style pretzel, pimento cheese and honey mustard",16.00,disney-springs/edison
-2026-12-21,The Edison,Disney Springs,Spinach Parmesan Dip,Shares & Nibbles,Lunch; Dinner,toasted breadcrumbs and fresh tortilla chips,18.00,disney-springs/edison
-2026-12-21,The Edison,Disney Springs,MD-Style Blue Crab Dip,Shares & Nibbles,Lunch; Dinner,Old-Bay-seasoned naan,19.00,disney-springs/edison
-2026-12-21,The Edison,Disney Springs,Electri-Fries,Shares & Nibbles,Lunch; Dinner,"loaded l. burbank fries, black truffle fontina sauce, bacon, parmesan and green onion, truffle oil",18.00,disney-springs/edison
+2026-12-21,The Edison,Disney Springs,Cornbread & Biscuit Basket,Shares & Nibbles,Brunch; Lunch; Dinner,"house-made corn bread & buttermilk biscuits, seasonal jam, maple butter (V)",14.00,disney-springs/edison
+2026-12-21,The Edison,Disney Springs,"DB ""Clothesline"" Candied Bacon",Shares & Nibbles,Brunch; Lunch; Dinner,"maple, black pepper, sweet & spicy pickles",19.00,disney-springs/edison
+2026-12-21,The Edison,Disney Springs,Deviled Eggs,Shares & Nibbles,Brunch; Lunch; Dinner,"cage-free, traditional, crispy potato cake, bacon, smokey paprika",15.00,disney-springs/edison
+2026-12-21,The Edison,Disney Springs,Angeled Eggs,Shares & Nibbles,Brunch; Lunch; Dinner,"cage-free, traditional, potato cake, 1 oz caviar",99.00,disney-springs/edison
+2026-12-21,The Edison,Disney Springs,Monumental Pretzel,Shares & Nibbles,Brunch; Lunch; Dinner,"bavarian-style pretzel, everything bagel spice, scallion cream cheese, house mustard (V)",16.00,disney-springs/edison
+2026-12-21,The Edison,Disney Springs,MD-Style Blue Crab Dip,Shares & Nibbles,Brunch; Lunch; Dinner,Old-Bay-seasoned naan,19.00,disney-springs/edison
+2026-12-21,The Edison,Disney Springs,Electri-Tots,Shares & Nibbles,Brunch,"loaded crispy tater tots, bacon, crema, smoked jalapeño gouda sauce, scallions",18.00,disney-springs/edison
+2026-12-21,The Edison,Disney Springs,Sticky Monkey Bread,Shares & Nibbles,Brunch,"House made apple-cinnamon brioche pull-apart, toffee caramel. Make it “TIPSY” with whiskey caramel 3.00.",16.00,disney-springs/edison
+2026-12-21,The Edison,Disney Springs,Avocado Toast,Patented Specialties,Brunch,"sourdough toast, avocado, two fried eggs, arugula salad, pickled onions, white balsamic",23.00,disney-springs/edison
+2026-12-21,The Edison,Disney Springs,Buttermilk Pancakes,Patented Specialties,Brunch,"mama edison's choice, season preparation, served with smoky bacon",22.00,disney-springs/edison
+2026-12-21,The Edison,Disney Springs,The Early Bird,Patented Specialties,Brunch,"buttermilk fried chicken, cherry pepper maple, crispy bacon, fried egg, big ol’biscuit",25.00,disney-springs/edison
+2026-12-21,The Edison,Disney Springs,Chicken and Waffles,Patented Specialties,Brunch,(brunch size – one chicken breast),24.00,disney-springs/edison
+2026-12-21,The Edison,Disney Springs,Big Ol' Biscuit Sando,Patented Specialties,Brunch,"handmade buttermilk biscuit, house sausage, crispy bacon, two fried eggs, new school american cheese, tater tots",23.00,disney-springs/edison
+2026-12-21,The Edison,Disney Springs,Tomato Soup and Gooey Grilled Cheese,Patented Specialties,Brunch; Lunch; Dinner,"sharp cheddar, american, alpine swiss, provolone, parmesan-toasted sourdough. Add Tomato (4) | Add Onion (3) | Add Bacon (5)",23.00,disney-springs/edison
+2026-12-21,The Edison,Disney Springs,"The PB, B&B Electric Co.",Patented Specialties,Brunch; Lunch; Dinner,"butter griddled sourdough, peanut butter, smokey bacon, banana, tater tots",23.00,disney-springs/edison
+2026-12-21,The Edison,Disney Springs,The Churrasco Sandwich,Patented Specialties,Brunch; Lunch; Dinner,"pressed ciabatta, ny strip roast beef, arugula, carmelized onion, cherry tomatoes, chimichurri, tater tots",27.00,disney-springs/edison
+2026-12-21,The Edison,Disney Springs,New York Strip*,Patented Specialties,Brunch; Lunch; Dinner,"certified angus beef, house chimichurri, tater tots",53.00,disney-springs/edison
+2026-12-21,The Edison,Disney Springs,Blackened Salmon*,Patented Specialties,Brunch; Lunch; Dinner,"roasted baby carrots, cauliflower, tomatoes, citrus remoulade",37.00,disney-springs/edison
+2026-12-21,The Edison,Disney Springs,Power Plant,Salads,Brunch; Lunch; Dinner,"Mixed greens, baby arugula, strawberries, pickled red onion, feta, candied walnut, white balsamic vinaigrette. Add chicken 9 | Add shrimp* 10 | Add steak* 14 | Add blackened salmon* 12",17.00,disney-springs/edison
+2026-12-21,The Edison,Disney Springs,Caesar,Salads,Brunch; Lunch; Dinner,"romaine hearts, sourdough croutons, caesar dressing and parmesan. Add chicken 9 | Add shrimp* 10 | Add steak* 14 | Add blackened salmon* 12",17.00,disney-springs/edison
+2026-12-21,The Edison,Disney Springs,Chopped Cobb,Salads,Brunch; Lunch; Dinner,"romaine hearts, grilled chicken, hatch pepper gouda, tomatoes, cucumber, celery, bacon, hard-boiled egg, avocado ranch",23.00,disney-springs/edison
+2026-12-21,The Edison,Disney Springs,The Edison*,Burgers*,Brunch; Lunch; Dinner,"signature burger blend, sharp cheddar, smoked bacon, pickles, lettuce, tomato, Edison Sauce, I. Burbank fries",26.50,disney-springs/edison
+2026-12-21,The Edison,Disney Springs,The Brunch Stack,Burgers*,Brunch,"signature burger blend, new school american cheese, bacon, avocado, hash brown, fried egg, brioche",26.50,disney-springs/edison
+2026-12-21,The Edison,Disney Springs,The American*,Burgers*,Brunch; Lunch; Dinner,"signature burger blend, american cheese, lettuce, tomato and pickles. l. burbank fries",24.00,disney-springs/edison
+2026-12-21,The Edison,Disney Springs,The Impostor,Burgers*,Brunch,"plant-based Impossible burger patty, vegan cheese, lettuce, tomato, pickle, pretzel bun (PB)",23.00,disney-springs/edison
+2026-12-21,The Edison,Disney Springs,Crispy Tater Tots,Side Synergy,Brunch,,8.00,disney-springs/edison
+2026-12-21,The Edison,Disney Springs,Hash Browns,Side Synergy,Brunch,,8.00,disney-springs/edison
+2026-12-21,The Edison,Disney Springs,Pecan Smoked Bacon,Side Synergy,Brunch,,8.00,disney-springs/edison
+2026-12-21,The Edison,Disney Springs,Roasted Baby Carrots & Cauliflower,Side Synergy,Brunch,"extra virgin olive oil, sea salt (pb) (gf)",8.00,disney-springs/edison
+2026-12-21,The Edison,Disney Springs,House Sausage,Side Synergy,Brunch,,8.00,disney-springs/edison
+2026-12-21,The Edison,Disney Springs,Belgian Waffle,Side Synergy,Brunch,maple syrup,8.00,disney-springs/edison
+2026-12-21,The Edison,Disney Springs,Piggyback Maple Old-Fashioned,Brunch Cocktails,Brunch,"WhistlePig PiggyBack bourbon, bourbon barrel aged vermont maple syrup, Rivulet pecan liqueur, black walnut bitters, bacon garnish",18.00,disney-springs/edison
+2026-12-21,The Edison,Disney Springs,Rubus Shandy,Brunch Cocktails,Brunch,"Rubus raspberry ale, watermelon juice, lemonade, lemon wedge",12.00,disney-springs/edison
+2026-12-21,The Edison,Disney Springs,Bloody Mary,Brunch Cocktails,Brunch,"Grey Goose, bloody mary mix, lime juice, bacon, blue cheese olive, gem lettuce",16.00,disney-springs/edison
+2026-12-21,The Edison,Disney Springs,Mimosa,Brunch Cocktails,Brunch,"Sipsmith Lemon Drizzle Gin, Stirring’s All Natural Ginger Liqueur, Honey, Lemon Juice, Cranberry Juice, Fresh Savannah Bee Company® Honeycomb",13.00,disney-springs/edison
+2026-12-21,The Edison,Disney Springs,"Freixenet, Brut Cava, Spain",Sparkling Wines ,Brunch; Lunch; Dinner,,52.00,disney-springs/edison
+2026-12-21,The Edison,Disney Springs,"Veuve Clicquot Champagne, Brut, Yellow Label",Sparkling Wines ,Brunch; Lunch; Dinner,,190.00,disney-springs/edison
+2026-12-21,The Edison,Disney Springs,"Brut Rosé, Sergura Viudas Cava, Spain",Sparkling Wines ,Brunch; Lunch; Dinner,,15.00,disney-springs/edison
+2026-12-21,The Edison,Disney Springs,"Rosé, Château Peyrassol, Côtes de Provence, France",White and Rosé Wines,Brunch; Lunch; Dinner,,60.00,disney-springs/edison
+2026-12-21,The Edison,Disney Springs,"Reisling, August Kessler, Rheingau, Germany",White and Rosé Wines,Brunch; Lunch; Dinner,,60.00,disney-springs/edison
+2026-12-21,The Edison,Disney Springs,"Moscato, Piedmonte, Italy",White and Rosé Wines,Brunch; Lunch; Dinner,,64.00,disney-springs/edison
+2026-12-21,The Edison,Disney Springs,"Pinot Grigio, Terredirai Pinot Grigio, Delle Venezie, Italy",White and Rosé Wines,Brunch; Lunch; Dinner,,52.00,disney-springs/edison
+2026-12-21,The Edison,Disney Springs,"Sauvignon Blanc, Frenzy, Marlborough Valley, New Zealand",White and Rosé Wines,Brunch; Lunch; Dinner,,56.00,disney-springs/edison
+2026-12-21,The Edison,Disney Springs,"Sauvignon Blanc, Kim Crawford, Marlborough Valley, New Zealand",White and Rosé Wines,Brunch; Lunch; Dinner,,78.00,disney-springs/edison
+2026-12-21,The Edison,Disney Springs,"Chardonnay, Wente, Livermore Valley, California",White and Rosé Wines,Brunch; Lunch; Dinner,,60.00,disney-springs/edison
+2026-12-21,The Edison,Disney Springs,"Chardonnay, Cakebread, Napa Valley, California",White and Rosé Wines,Brunch; Lunch; Dinner,,120.00,disney-springs/edison
+2026-12-21,The Edison,Disney Springs,"Rhone Blend, Cotes du Rhone, E. Guigal, France",Red Wines ,Brunch; Lunch; Dinner,,68.00,disney-springs/edison
+2026-12-21,The Edison,Disney Springs,"Red Blend, Unshackled, Napa Valley, California",Red Wines ,Brunch; Lunch; Dinner,,64.00,disney-springs/edison
+2026-12-21,The Edison,Disney Springs,"Red Blend, The Prisoner, Napa Valley, California 2022",Red Wines ,Brunch; Lunch; Dinner,,115.00,disney-springs/edison
+2026-12-21,The Edison,Disney Springs,"Pinot Noir, The Seeker, France",Red Wines ,Brunch; Lunch; Dinner,,64.00,disney-springs/edison
+2026-12-21,The Edison,Disney Springs,"Pinot Noir, Solena, Grand Cuvée, Willamette Valley, Oregon",Red Wines ,Brunch; Lunch; Dinner,,76.00,disney-springs/edison
+2026-12-21,The Edison,Disney Springs,"Zinfandel, The Federalist, Lodi",Red Wines ,Brunch; Lunch; Dinner,,60.00,disney-springs/edison
+2026-12-21,The Edison,Disney Springs,"Cabernet Sauvignon, Rickshaw, Paso Robles, California",Red Wines ,Brunch; Lunch; Dinner,,56.00,disney-springs/edison
+2026-12-21,The Edison,Disney Springs,"Cabernet Sauvignon, Silver Oak, Alexander Valley, Sonoma, California 2020",Red Wines ,Brunch; Lunch; Dinner,,185.00,disney-springs/edison
+2026-12-21,The Edison,Disney Springs,"Cabernet Blend, Overture by Opus One, Napa Valley, California 2021",Red Wines ,Brunch; Lunch; Dinner,"Wine Spectator Score: 91. Tasting Notes: Fruity and elegant in style, featuring crunchy apple and red peach flavors filled with notes of sage cream. The lilting finish is long and delivers accents of wet stone.",320.00,disney-springs/edison
+2026-12-21,The Edison,Disney Springs,"Cabernet Blend, Opus One, Napa Valley, California",Red Wines ,Brunch; Lunch; Dinner,"Wine Spectator Score: 91. Tasting Notes: Fruity and elegant in style, featuring crunchy apple and red peach flavors filled with notes of sage cream. The lilting finish is long and delivers accents of wet stone.",750.00,disney-springs/edison
+2026-12-21,The Edison,Disney Springs,Corona Light,"Draft, Bottled, Canned Beers & Cider",Brunch; Lunch; Dinner,"Light Lager, Mexico, 4.1% ABV",12.00,disney-springs/edison
+2026-12-21,The Edison,Disney Springs,Stella Artois,"Draft, Bottled, Canned Beers & Cider",Brunch; Lunch; Dinner,"Pilsner, Belgium, 5.0% ABV",12.00,disney-springs/edison
+2026-12-21,The Edison,Disney Springs,Yuengling,"Draft, Bottled, Canned Beers & Cider",Brunch; Lunch; Dinner,"Amber Lager, Pottsville, PA, 4.4% ABV",11.00,disney-springs/edison
+2026-12-21,The Edison,Disney Springs,Heineken 0.0,"Draft, Bottled, Canned Beers & Cider",Brunch; Lunch; Dinner,"Malt Lager, The Netherlands, 0% ABV",11.00,disney-springs/edison
+2026-12-21,The Edison,Disney Springs,Weinhenstephan Hefeweissbier,"Draft, Bottled, Canned Beers & Cider",Brunch; Lunch; Dinner,"Hefeweizen, Germany, 5.4% ABV",15.00,disney-springs/edison
+2026-12-21,The Edison,Disney Springs,Kasteel Rubus Raspberry Ale,"Draft, Bottled, Canned Beers & Cider",Brunch; Lunch; Dinner,"Belgian Fruit Ale, Belgium, 17 oz can, 7% ABV",18.00,disney-springs/edison
+2026-12-21,The Edison,Disney Springs,Chimay Grande Reserve,"Draft, Bottled, Canned Beers & Cider",Brunch; Lunch; Dinner,"Belgian Strong Ale, Belgium, 9% ABV",23.00,disney-springs/edison
+2026-12-21,The Edison,Disney Springs,Funky Buddha Floridian,"Draft, Bottled, Canned Beers & Cider",Brunch; Lunch; Dinner,"Hefeweizen, Oakland Park, FL, 5.2% ABV",12.00,disney-springs/edison
+2026-12-21,The Edison,Disney Springs,Elysian Space Dust,"Draft, Bottled, Canned Beers & Cider",Brunch; Lunch; Dinner,"American IPA, Seattle, WA, 8.2% ABV",13.00,disney-springs/edison
+2026-12-21,The Edison,Disney Springs,Motorworks Brewing Pulp Friction,"Draft, Bottled, Canned Beers & Cider",Brunch; Lunch; Dinner,"American IPA, Bradenton, FL ,6.8% ABV",12.00,disney-springs/edison
+2026-12-21,The Edison,Disney Springs,Crooked Can Space Cowboi,"Draft, Bottled, Canned Beers & Cider",Brunch; Lunch; Dinner,"Hazy Imperial IPA, Winter Garden, FL, 8.5% ABV",14.00,disney-springs/edison
+2026-12-21,The Edison,Disney Springs,Breckenridge Vanilla Porter,"Draft, Bottled, Canned Beers & Cider",Brunch; Lunch; Dinner,"American Porter, Colorado, 5.4% ABV",13.00,disney-springs/edison
+2026-12-21,The Edison,Disney Springs,Angry Orchard Crisp Apple,"Draft, Bottled, Canned Beers & Cider",Brunch; Lunch; Dinner,"Cider, Walden, NY, 5.0% ABV",12.00,disney-springs/edison
+2026-12-21,The Edison,Disney Springs,Rekorderlig Pear,"Draft, Bottled, Canned Beers & Cider",Brunch; Lunch; Dinner,"Cider, Sweden, 4.5% ABV",13.00,disney-springs/edison
+2026-12-21,The Edison,Disney Springs,Destihl Seasonal Sour,"Draft, Bottled, Canned Beers & Cider",Brunch; Lunch; Dinner,"Sour Ale, Normal, IL, 5.5% ABV",14.00,disney-springs/edison
+2026-12-21,The Edison,Disney Springs,Truly Seltzer,"Draft, Bottled, Canned Beers & Cider",Brunch; Lunch; Dinner,"Hard Seltzer, Boston, MA, 5.0% ABV",11.00,disney-springs/edison
+2026-12-21,The Edison,Disney Springs,The Edison Signature Pilsner,"Draft, Bottled, Canned Beers & Cider",Brunch; Lunch; Dinner,"In collaboration with Hidden Springs Ale Works, Tampa, FL, 5.4% ABV",10.00,disney-springs/edison
+2026-12-21,The Edison,Disney Springs,Bud Light Lager,"Draft, Bottled, Canned Beers & Cider",Brunch; Lunch; Dinner,"Anheuser Busch, St. Louis, MO, 4.2% abv",10.00,disney-springs/edison
+2026-12-21,The Edison,Disney Springs,Hazy Little Thing IPA,"Draft, Bottled, Canned Beers & Cider",Brunch; Lunch; Dinner,"Sierra Nevada, Chico, FL, 6.7% abv",11.00,disney-springs/edison
+2026-12-21,The Edison,Disney Springs,Sam Adams Seasonal,"Draft, Bottled, Canned Beers & Cider",Brunch; Lunch; Dinner,"Sam Adams, Boston, MA, 5.3% ABV",11.00,disney-springs/edison
+2026-12-21,The Edison,Disney Springs,Modelo,"Draft, Bottled, Canned Beers & Cider",Brunch; Lunch; Dinner,"Modelo Lager, Mexico, 4.4% abv",11.00,disney-springs/edison
+2026-12-21,The Edison,Disney Springs,Orange Crush Wheat Beer,"Draft, Bottled, Canned Beers & Cider",Brunch; Lunch; Dinner,"Hidden Springs, Tampa, FL 5.7% ABV",13.00,disney-springs/edison
+2026-12-21,The Edison,Disney Springs,Buffalo Wings,Shares & Nibbles,Lunch; Dinner,"jumbo chicken wings, classic buffalo, house ranch",18.00,disney-springs/edison
+2026-12-21,The Edison,Disney Springs,Spinach Parmesan Dip,Shares & Nibbles,Lunch; Dinner,fresh tortilla chips (V) (GF),18.00,disney-springs/edison
+2026-12-21,The Edison,Disney Springs,Electri-Fries,Shares & Nibbles,Lunch; Dinner,"loaded crispy tater tots, bacon, crema, smoked jalapeño gouda sauce, scallions",18.00,disney-springs/edison
 2026-12-21,The Edison,Disney Springs,Cracklins,Shares & Nibbles,Lunch; Dinner,"chili-lime seasoning, house ranch dressing, bourbon bbq",12.00,disney-springs/edison
 2026-12-21,The Edison,Disney Springs,Fried Pickle Spears,Shares & Nibbles,Lunch; Dinner,with house ranch dressing,15.00,disney-springs/edison
-2026-12-21,The Edison,Disney Springs,Power Plant,Salads,Lunch; Dinner,"Mixed greens, baby arugula, strawberries, pickled red onion, feta, candied walnut, white balsamic vinaigrette. Add chicken 9 | Add shrimp* 10 | Add steak* 14 | Add blackened salmon* 12",17.00,disney-springs/edison
-2026-12-21,The Edison,Disney Springs,Caesar,Salads,Lunch; Dinner,"romaine hearts, sourdough croutons, caesar dressing and parmesan. Add chicken 9 | Add shrimp* 10 | Add steak* 14 | Add blackened salmon* 12",17.00,disney-springs/edison
-2026-12-21,The Edison,Disney Springs,Chopped Cobb,Salads,Lunch; Dinner,"romaine hearts, grilled chicken, hatch pepper gouda, tomatoes, cucumber, celery, bacon, hard-boiled egg, avocado ranch",23.00,disney-springs/edison
-2026-12-21,The Edison,Disney Springs,The Edison*,Burgers*,Lunch; Dinner,"signature burger blend, sharp cheddar, smoked bacon, pickles, lettuce, tomato, Edison Sauce, I. Burbank fries",25.50,disney-springs/edison
-2026-12-21,The Edison,Disney Springs,American Cheeseburger*,Burgers*,Lunch; Dinner,"signature burger blend, american cheese, lettuce, tomato and pickles. l. burbank fries",23.00,disney-springs/edison
-2026-12-21,The Edison,Disney Springs,The Melt,Burgers*,Lunch; Dinner,"signature burger blend, butter griddled marble rye, caramelized onions, swiss, and l. burbank fries",24.00,disney-springs/edison
-2026-12-21,The Edison,Disney Springs,Impostor Burger,Burgers*,Lunch; Dinner,"plant-based Impossible burger patty, vegan cheese, lettuce, tomato, pickle, kaiser roll, l. burbank fries",23.00,disney-springs/edison
-2026-12-21,The Edison,Disney Springs,Tomato Soup and Gooey Grilled Cheese,Patented Specialties,Lunch; Dinner,"sharp cheddar, american, alpine swiss, provolone, parmesan-toasted sourdough. Add Tomato 4 | Add Onion 3 | Add Bacon 5",23.00,disney-springs/edison
+2026-12-21,The Edison,Disney Springs,The Melt,Burgers*,Lunch; Dinner,"signature burger blend, butter griddled marble rye, caramelized onions, swiss, and l. burbank fries",25.00,disney-springs/edison
+2026-12-21,The Edison,Disney Springs,Impostor Burger,Burgers*,Lunch; Dinner,"plant-based Impossible burger patty, vegan cheese, lettuce, tomato, pickle, pretzel bun (PB)",23.00,disney-springs/edison
 2026-12-21,The Edison,Disney Springs,Chicken and Waffles,Patented Specialties,Lunch; Dinner,"buttermilk battered chicken breasts, crispy buttered Belgian waffle, cherry pepper maple syrup",33.00,disney-springs/edison
-2026-12-21,The Edison,Disney Springs,"The PB, B&B Electric Co.",Patented Specialties,Lunch; Dinner,"butter griddled sourdough, peanut butter, smokey bacon, banana, l.burbank fries",23.00,disney-springs/edison
-2026-12-21,The Edison,Disney Springs,The Churrasco,Patented Specialties,Lunch; Dinner,"pressed ciabatta, ny strip roast beef, arugula, carmelized onion, cherry tomatoes, chimichurri, l. burbank fries",25.00,disney-springs/edison
-2026-12-21,The Edison,Disney Springs,New York Strip*,Patented Specialties,Lunch; Dinner,"certified angus beef, house chimichurri, l. burbank fries",53.00,disney-springs/edison
-2026-12-21,The Edison,Disney Springs,High-Voltage Chicken Sandwich,Patented Specialties,Lunch; Dinner,"fried chicken, cilantro garlic aioli, lettuce, tomato, pickles, l. burbank fries",24.50,disney-springs/edison
-2026-12-21,The Edison,Disney Springs,Blackened Salmon*,Patented Specialties,Lunch; Dinner,"roasted baby carrots, cauliflower, tomatoes, citrus remoulade",37.00,disney-springs/edison
-2026-12-21,The Edison,Disney Springs,St. Louis Ribs,Patented Specialties,Lunch; Dinner,"apple braised ribs, bourbon bbq, house cabbage slaw, l. Burbank fries",36.00,disney-springs/edison
+2026-12-21,The Edison,Disney Springs,High-Voltage Chicken Sandwich,Patented Specialties,Lunch; Dinner,"buttermilk- fried buffalo chicken, pimento cheese, bibb lettuce, tomato, pickle, pretzel bun, l. burbank fries",26.00,disney-springs/edison
+2026-12-21,The Edison,Disney Springs,St. Louis Ribs,Patented Specialties,Lunch; Dinner,"apple braised ribs, bourbon bbq, house cabbage slaw, l. Burbank fries",37.00,disney-springs/edison
 2026-12-21,The Edison,Disney Springs,Short Rib,Patented Specialties,Lunch; Dinner,"red-wine-braised, porcini gravy, dreamy mash, green beans",39.00,disney-springs/edison
 2026-12-21,The Edison,Disney Springs,L. Burbank Fries,Patented Partners,Lunch; Dinner,,8.00,disney-springs/edison
 2026-12-21,The Edison,Disney Springs,Dreamy Mash,Patented Partners,Lunch; Dinner,buttery mashed potatoes,10.00,disney-springs/edison
@@ -782,7 +844,6 @@ Pulled,Restaurant,Park,Item,Category,MealPeriods,Description,Price,Source
 2026-12-21,The Edison,Disney Springs,House-made Sorbet,Sweets,Lunch; Dinner,strawberry or lemon,12.00,disney-springs/edison
 2026-12-21,The Edison,Disney Springs,House-made Gelato,Sweets,Lunch; Dinner,vanilla or chocolate,12.00,disney-springs/edison
 2026-12-21,The Edison,Disney Springs,Mikey’s Bag-A-Donuts,Sweets,Lunch; Dinner,"warm powdered sugar donuts, Nutella, raspberry sauce",16.00,disney-springs/edison
-2026-12-21,The Edison,Disney Springs,Churraffle Sundae,Sweets,Lunch; Dinner,"cinnamon sugar-coated crispy waffles, espresso gelato, caramel sauce, whipped cream",15.00,disney-springs/edison
 2026-12-21,The Edison,Disney Springs,Chicken Tenders,Kid's Main Course,Lunch; Dinner,,17.00,disney-springs/edison
 2026-12-21,The Edison,Disney Springs,Grilled Cheese,Kid's Main Course,Lunch; Dinner,,17.00,disney-springs/edison
 2026-12-21,The Edison,Disney Springs,Burger or Cheeseburger,Kid's Main Course,Lunch; Dinner,,17.00,disney-springs/edison
@@ -795,58 +856,6 @@ Pulled,Restaurant,Park,Item,Category,MealPeriods,Description,Price,Source
 2026-12-21,The Edison,Disney Springs,A Dame'll Sting Ya,Edison's Elixers,Lunch; Dinner,"Sipsmith Lemon Drizzle Gin, Stirring’s All Natural Ginger Liqueur, Honey, Lemon Juice, Cranberry Juice, Fresh Savannah Bee Company® Honeycomb",19.00,disney-springs/edison
 2026-12-21,The Edison,Disney Springs,Apple Propellant,Mocktails,Lunch; Dinner,"Apple Cider, Honey, Lemon Juice, Ginger Ale",8.00,disney-springs/edison
 2026-12-21,The Edison,Disney Springs,Smoke & Mirrors,Mocktails,Lunch; Dinner,"Pineapple Juice, Lemon Juice, Lime Juice, Orgeat",8.00,disney-springs/edison
-2026-12-21,The Edison,Disney Springs,Corona Light,"Draft, Bottled, Canned Beers & Cider",Lunch; Dinner,"Light Lager, Mexico, 4.1% ABV",12.00,disney-springs/edison
-2026-12-21,The Edison,Disney Springs,Stella Artois,"Draft, Bottled, Canned Beers & Cider",Lunch; Dinner,"Pilsner, Belgium, 5.0% ABV",12.00,disney-springs/edison
-2026-12-21,The Edison,Disney Springs,Yuengling,"Draft, Bottled, Canned Beers & Cider",Lunch; Dinner,"Amber Lager, Pottsville, PA, 4.4% ABV",11.00,disney-springs/edison
-2026-12-21,The Edison,Disney Springs,Heineken 0.0,"Draft, Bottled, Canned Beers & Cider",Lunch; Dinner,"Malt Lager, The Netherlands, 0% ABV",11.00,disney-springs/edison
-2026-12-21,The Edison,Disney Springs,Weinhenstephan Hefeweissbier,"Draft, Bottled, Canned Beers & Cider",Lunch; Dinner,"Hefeweizen, Germany, 5.4% ABV",15.00,disney-springs/edison
-2026-12-21,The Edison,Disney Springs,Kasteel Rubus Raspberry Ale,"Draft, Bottled, Canned Beers & Cider",Lunch; Dinner,"Belgian Fruit Ale, Belgium, 17 oz can, 7% ABV",18.00,disney-springs/edison
-2026-12-21,The Edison,Disney Springs,Chimay Grande Reserve,"Draft, Bottled, Canned Beers & Cider",Lunch; Dinner,"Belgian Strong Ale, Belgium, 9% ABV",23.00,disney-springs/edison
-2026-12-21,The Edison,Disney Springs,Funky Buddha Floridian,"Draft, Bottled, Canned Beers & Cider",Lunch; Dinner,"Hefeweizen, Oakland Park, FL, 5.2% ABV",12.00,disney-springs/edison
-2026-12-21,The Edison,Disney Springs,Elysian Space Dust,"Draft, Bottled, Canned Beers & Cider",Lunch; Dinner,"American IPA, Seattle, WA, 8.2% ABV",13.00,disney-springs/edison
-2026-12-21,The Edison,Disney Springs,Motorworks Brewing Pulp Friction,"Draft, Bottled, Canned Beers & Cider",Lunch; Dinner,"American IPA, Bradenton, FL ,6.8% ABV",12.00,disney-springs/edison
-2026-12-21,The Edison,Disney Springs,Crooked Can Space Cowboi,"Draft, Bottled, Canned Beers & Cider",Lunch; Dinner,"Hazy Imperial IPA, Winter Garden, FL, 8.5% ABV",14.00,disney-springs/edison
-2026-12-21,The Edison,Disney Springs,Breckenridge Vanilla Porter,"Draft, Bottled, Canned Beers & Cider",Lunch; Dinner,"American Porter, Colorado, 5.4% ABV",13.00,disney-springs/edison
-2026-12-21,The Edison,Disney Springs,Angry Orchard Crisp Apple,"Draft, Bottled, Canned Beers & Cider",Lunch; Dinner,"Cider, Walden, NY, 5.0% ABV",12.00,disney-springs/edison
-2026-12-21,The Edison,Disney Springs,Rekorderlig Pear,"Draft, Bottled, Canned Beers & Cider",Lunch; Dinner,"Cider, Sweden, 4.5% ABV",13.00,disney-springs/edison
-2026-12-21,The Edison,Disney Springs,Destihl Seasonal Sour,"Draft, Bottled, Canned Beers & Cider",Lunch; Dinner,"Sour Ale, Normal, IL, 5.5% ABV",14.00,disney-springs/edison
-2026-12-21,The Edison,Disney Springs,Truly Seltzer,"Draft, Bottled, Canned Beers & Cider",Lunch; Dinner,"Hard Seltzer, Boston, MA, 5.0% ABV",11.00,disney-springs/edison
-2026-12-21,The Edison,Disney Springs,The Edison Signature Pilsner,"Draft, Bottled, Canned Beers & Cider",Lunch; Dinner,"In collaboration with Hidden Springs Ale Works, Tampa, FL, 5.4% ABV",10.00,disney-springs/edison
-2026-12-21,The Edison,Disney Springs,Bud Light Lager,"Draft, Bottled, Canned Beers & Cider",Lunch; Dinner,"Anheuser Busch, St. Louis, MO, 4.2% abv",10.00,disney-springs/edison
-2026-12-21,The Edison,Disney Springs,Hazy Little Thing IPA,"Draft, Bottled, Canned Beers & Cider",Lunch; Dinner,"Sierra Nevada, Chico, FL, 6.7% abv",11.00,disney-springs/edison
-2026-12-21,The Edison,Disney Springs,Sam Adams Seasonal,"Draft, Bottled, Canned Beers & Cider",Lunch; Dinner,"Sam Adams, Boston, MA, 5.3% ABV",11.00,disney-springs/edison
-2026-12-21,The Edison,Disney Springs,Modelo,"Draft, Bottled, Canned Beers & Cider",Lunch; Dinner,"Modelo Lager, Mexico, 4.4% abv",11.00,disney-springs/edison
-2026-12-21,The Edison,Disney Springs,Orange Crush Wheat Beer,"Draft, Bottled, Canned Beers & Cider",Lunch; Dinner,"Hidden Springs, Tampa, FL 5.7% ABV",13.00,disney-springs/edison
-2026-12-21,The Edison,Disney Springs,"Freixenet, Brut Cava, Spain",Sparkling Wines ,Lunch; Dinner,,52.00,disney-springs/edison
-2026-12-21,The Edison,Disney Springs,"Veuve Clicquot Champagne, Brut, Yellow Label",Sparkling Wines ,Lunch; Dinner,,190.00,disney-springs/edison
-2026-12-21,The Edison,Disney Springs,"Brut Rosé, Sergura Viudas Cava, Spain",Sparkling Wines ,Lunch; Dinner,,15.00,disney-springs/edison
-2026-12-21,The Edison,Disney Springs,"Rosé, Château Peyrassol, Côtes de Provence, France",White and Rosé Wines,Lunch; Dinner,,60.00,disney-springs/edison
-2026-12-21,The Edison,Disney Springs,"Reisling, August Kessler, Rheingau, Germany",White and Rosé Wines,Lunch; Dinner,,60.00,disney-springs/edison
-2026-12-21,The Edison,Disney Springs,"Moscato, Piedmonte, Italy",White and Rosé Wines,Lunch; Dinner,,64.00,disney-springs/edison
-2026-12-21,The Edison,Disney Springs,"Pinot Grigio, Terredirai Pinot Grigio, Delle Venezie, Italy",White and Rosé Wines,Lunch; Dinner,,52.00,disney-springs/edison
-2026-12-21,The Edison,Disney Springs,"Sauvignon Blanc, Frenzy, Marlborough Valley, New Zealand",White and Rosé Wines,Lunch; Dinner,,56.00,disney-springs/edison
-2026-12-21,The Edison,Disney Springs,"Sauvignon Blanc, Kim Crawford, Marlborough Valley, New Zealand",White and Rosé Wines,Lunch; Dinner,,78.00,disney-springs/edison
-2026-12-21,The Edison,Disney Springs,"Chardonnay, Wente, Livermore Valley, California",White and Rosé Wines,Lunch; Dinner,,60.00,disney-springs/edison
-2026-12-21,The Edison,Disney Springs,"Chardonnay, Cakebread, Napa Valley, California",White and Rosé Wines,Lunch; Dinner,,120.00,disney-springs/edison
-2026-12-21,The Edison,Disney Springs,"Rhone Blend, Cotes du Rhone, E. Guigal, France",Red Wines ,Lunch; Dinner,,68.00,disney-springs/edison
-2026-12-21,The Edison,Disney Springs,"Red Blend, Unshackled, Napa Valley, California",Red Wines ,Lunch; Dinner,,64.00,disney-springs/edison
-2026-12-21,The Edison,Disney Springs,"Red Blend, The Prisoner, Napa Valley, California 2022",Red Wines ,Lunch; Dinner,,115.00,disney-springs/edison
-2026-12-21,The Edison,Disney Springs,"Pinot Noir, The Seeker, France",Red Wines ,Lunch; Dinner,,64.00,disney-springs/edison
-2026-12-21,The Edison,Disney Springs,"Pinot Noir, Solena, Grand Cuvée, Willamette Valley, Oregon",Red Wines ,Lunch; Dinner,,76.00,disney-springs/edison
-2026-12-21,The Edison,Disney Springs,"Zinfandel, The Federalist, Lodi",Red Wines ,Lunch; Dinner,,60.00,disney-springs/edison
-2026-12-21,The Edison,Disney Springs,"Cabernet Sauvignon, Rickshaw, Paso Robles, California",Red Wines ,Lunch; Dinner,,56.00,disney-springs/edison
-2026-12-21,The Edison,Disney Springs,"Cabernet Sauvignon, Silver Oak, Alexander Valley, Sonoma, California 2020",Red Wines ,Lunch; Dinner,,185.00,disney-springs/edison
-2026-12-21,The Edison,Disney Springs,"Cabernet Blend, Overture by Opus One, Napa Valley, California 2021",Red Wines ,Lunch; Dinner,"Wine Spectator Score: 91. Tasting Notes: Fruity and elegant in style, featuring crunchy apple and red peach flavors filled with notes of sage cream. The lilting finish is long and delivers accents of wet stone.",320.00,disney-springs/edison
-2026-12-21,The Edison,Disney Springs,"Cabernet Blend, Opus One, Napa Valley, California",Red Wines ,Lunch; Dinner,"Wine Spectator Score: 91. Tasting Notes: Fruity and elegant in style, featuring crunchy apple and red peach flavors filled with notes of sage cream. The lilting finish is long and delivers accents of wet stone.",750.00,disney-springs/edison
-2026-12-21,The Edison,Disney Springs,Brunch Message,Join us Saturday and Sunday from 11:30am–3:00pm for exclusive brunch offerings,Lunch,Select lunch menu items may not be available during brunch hours. Ask your server for details.,23.00,disney-springs/edison
-2026-12-21,The Edison,Disney Springs,Sticky Monkey Bread,Join us Saturday and Sunday from 11:30am–3:00pm for exclusive brunch offerings,Lunch,"House made apple-cinnamon brioche pull-apart, toffee caramel. Make it “TIPSY” with whiskey caramel 3.00.",16.00,disney-springs/edison
-2026-12-21,The Edison,Disney Springs,Churrafles,Join us Saturday and Sunday from 11:30am–3:00pm for exclusive brunch offerings,Lunch,"cinnamon sugared, fried waffles, vanilla cream, dulce de leche",15.00,disney-springs/edison
-2026-12-21,The Edison,Disney Springs,The Brunch Stack,Join us Saturday and Sunday from 11:30am–3:00pm for exclusive brunch offerings,Lunch,"new school american cheese, bacon, avocado, hash brown, fried egg, brioche",26.00,disney-springs/edison
-2026-12-21,The Edison,Disney Springs,Avocado Toast,Join us Saturday and Sunday from 11:30am–3:00pm for exclusive brunch offerings,Lunch,"sourdough toast, avocado, two fried eggs, arugula salad, pickled onions, white balsamic",23.00,disney-springs/edison
-2026-12-21,The Edison,Disney Springs,The Early Bird,Join us Saturday and Sunday from 11:30am–3:00pm for exclusive brunch offerings,Lunch,"buttermilk fried chicken, cherry pepper maple, crispy bacon, fried egg, big ol’biscuit",25.00,disney-springs/edison
-2026-12-21,The Edison,Disney Springs,Chicken and Waffles,Join us Saturday and Sunday from 11:30am–3:00pm for exclusive brunch offerings,Lunch,(brunch size – one chicken breast),24.00,disney-springs/edison
-2026-12-21,The Edison,Disney Springs,French Toast,Join us Saturday and Sunday from 11:30am–3:00pm for exclusive brunch offerings,Lunch,"butter griddled, bread pudding style, berries & cream",23.00,disney-springs/edison
-2026-12-21,The Edison,Disney Springs,Big Ol' Biscuit Sando,Join us Saturday and Sunday from 11:30am–3:00pm for exclusive brunch offerings,Lunch,"handmade buttermilk biscuit, house sausage, crispy bacon, two fried eggs, new school american cheese, tater tots or burbank fries",23.00,disney-springs/edison
 2026-12-21,eet by Maneet Chauhan,Disney Springs,eet Bread Service with Pimento Whipped Paneer,Shareables,Lunch; Dinner,"buttered naan, garlic naan, pimento whipped paneer cheese, masala vegetable sticks, indian pickle, coriander honey, chutneys",19.95,disney-springs/eet-by-maneet-chauhan
 2026-12-21,eet by Maneet Chauhan,Disney Springs,Tandoori Chicken Poutine,Shareables,Lunch; Dinner,"chaat masala fries, tandoori chicken, white cheddar curds, rich tomato butter sauce",15.95,disney-springs/eet-by-maneet-chauhan
 2026-12-21,eet by Maneet Chauhan,Disney Springs,D.I.Y. Pani Puri,Shareables,Lunch; Dinner,"crispy semolina puffs, black garbanzo beans, potatoes, tamarind, date chutney, mint cilantro water",12.95,disney-springs/eet-by-maneet-chauhan
