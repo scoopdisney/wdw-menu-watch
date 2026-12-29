@@ -45,6 +45,7 @@ Pulled,Restaurant,Park,Item,Category,MealPeriods,Description,Price,Source
 2026-12-29,Connections Café,EPCOT,Cranberry Bliss Bar,Pastries,Coffee – Bakery,,4.45,epcot/connections-cafe
 2026-12-29,Connections Café,EPCOT,Sugar Plum Cheese Danish,Pastries,Coffee – Bakery,,5.25,epcot/connections-cafe
 2026-12-29,Connections Café,EPCOT,Bearista Cake Pop,Pastries,Coffee – Bakery,,3.45,epcot/connections-cafe
+2026-12-29,Connections Café,EPCOT,Figment Mochi Doughnut,Festival of the Arts Food Offerings - Available starting 1/15,Coffee – Bakery,"topped with Grape Icing, Strawberry Icing, and Orange Pearls",5.29,epcot/connections-cafe
 2026-12-29,Connections Eatery,EPCOT,Sausage Pizza,Festival of the Holidays Offerings,Lunch And Dinner,"with Peppers, Onions, and Calabrian Honey",12.99,epcot/connections-eatery
 2026-12-29,Connections Eatery,EPCOT,Mistletoe Margarita,Festival of the Holidays Offerings with Alcohol,Lunch And Dinner,"Teremana Blanco Tequila, Lime Juice, Agave, and Grand Marnier Liqueur with Coconut Milk garnished with Cranberries and Rosemary",17.00,epcot/connections-eatery
 2026-12-29,Connections Eatery,EPCOT,Stitch Christmas Tree Sipper,Holiday Exclusive Souvenirs,Lunch And Dinner,"Includes any Fountain Beverage at time of purchase. Limit two (2) per person, per transaction. Available while supplies last.",22.99,epcot/connections-eatery
@@ -88,6 +89,7 @@ Pulled,Restaurant,Park,Item,Category,MealPeriods,Description,Price,Source
 2026-12-29,Connections Eatery,EPCOT,Mango Mai Tai,Beverages with Alcohol,Lunch And Dinner,"Bacardí Superior Rum, Myers's Original Dark Rum, Orgeat (Almond), Mango, Pineapple, and Lime Juices, and Grenadine",17.00,epcot/connections-eatery
 2026-12-29,Connections Eatery,EPCOT,Street Corn Pizza,Festival of the Arts Food Offerings - Available starting 1/15,Lunch And Dinner,"with Jalapeños, Chili-Lime Seasoning, and Corn Aïoli",12.49,epcot/connections-eatery
 2026-12-29,Connections Eatery,EPCOT,Cotton Candy Baumkuchen,Festival of the Arts Food Offerings - Available starting 1/15,Lunch And Dinner,,6.49,epcot/connections-eatery
+2026-12-29,Connections Eatery,EPCOT,Frozen Agua de Kiwi,Festival of the Arts Beverage Offerings - Available starting 1/15,Lunch And Dinner,with Strawberry Flavor-filled Pearls,5.29,epcot/connections-eatery
 2026-12-29,Connections Eatery,EPCOT,Frozen Agua de Kiwi,Festival of the Arts Offerings with Alcohol - Available starting 1/15,Lunch And Dinner,with Strawberry Flavor-filled Pearls with Bacardí Superior Rum,12.50,epcot/connections-eatery
 2026-12-29,Refreshment Outpost,EPCOT,Spiced Shrimp Stew with Jollof Rice,Festival of the Holidays Food Offerings,Snack,,7.19,epcot/refreshment-outpost
 2026-12-29,Refreshment Outpost,EPCOT,DOLE Whip® Raspberry in a Waffle Cone,Festival of the Holidays Food Offerings,Snack,(Plant-based),6.29,epcot/refreshment-outpost
@@ -174,7 +176,7 @@ Pulled,Restaurant,Park,Item,Category,MealPeriods,Description,Price,Source
 2026-12-29,Block & Hans,EPCOT,"Golden Road Brewing Mango Cart Wheat Ale- - Los Angeles, CA",Alcoholic Beverages,Bar – Lounge,,13.25,epcot/block-hans
 2026-12-29,Block & Hans,EPCOT,"Ciderboys Strawberry Magic Hard Cider - Steven's Point, WI",Alcoholic Beverages,Bar – Lounge,,14.00,epcot/block-hans
 2026-12-29,Block & Hans,EPCOT,"Owl's Brew Black Tea & Pineapple Hard Tea - New York, NY",Alcoholic Beverages,Bar – Lounge,,13.00,epcot/block-hans
-2026-12-29,Block & Hans,EPCOT,Cotton Candy Dream,Festival of the Arts Beverage Offerings - Available starting 1/15,Bar – Lounge,Frozen Minute Maid® Premium Lemonade with Cotton Candy Syrup layered with Frozen MinuteMaid® Premium Lemonade with Raspberry Syrup,6.59,epcot/block-hans
+2026-12-29,Block & Hans,EPCOT,Cotton Candy Dream,Festival of the Arts Beverage Offerings - Available starting 1/15,Bar – Lounge,Frozen MinuteMaid® Premium Lemonade with Cotton Candy Syrup layered with Frozen MinuteMaid® Premium Lemonade with Raspberry Syrup,6.59,epcot/block-hans
 2026-12-29,La Cantina de San Angel,EPCOT,Arroz Bowl with Marinated Grilled Chicken,Entrées,Lunch And Dinner,"Rice bowl topped with grilled chicken, corn, spicy tomato salsa, pickled onions, queso fresco and cilantro",15.50,epcot/cantina-de-san-angel
 2026-12-29,La Cantina de San Angel,EPCOT,Arroz Bowl with Barbacoa Beef or Shrimp,Entrées,Lunch And Dinner,"Rice bowl topped with barbacoa beef, corn, spicy tomato salsa, pickled onions, queso fresco and cilantro or Rice bowl topped with Mexican corn breaded shrimp, corn, shredded cabbage, salsa verde, and a mango relish",15.95,epcot/cantina-de-san-angel
 2026-12-29,La Cantina de San Angel,EPCOT,Tacos de Barbacoa,Entrées,Lunch And Dinner,Shredded Beef on homemade Corn Tortillas topped with Red Salsa and Cilantro. Served with Rice and Black Beans with Queso Fresco,16.50,epcot/cantina-de-san-angel
@@ -1597,16 +1599,14 @@ Pulled,Restaurant,Park,Item,Category,MealPeriods,Description,Price,Source
 2026-12-29,Crêpes À Emporter by La Crêperie de Paris,EPCOT,Evian Natural Spring Water,Boisson (Soft Drinks),Lunch And Dinner,,4.00,epcot/crepes-a-emporter
 2026-12-29,Crêpes À Emporter by La Crêperie de Paris,EPCOT,Perrier Sparkling Mineral Water,Boisson (Soft Drinks),Lunch And Dinner,,4.95,epcot/crepes-a-emporter
 2026-12-29,Crêpes À Emporter by La Crêperie de Paris,EPCOT,Regular Coffee,Boisson (Soft Drinks),Lunch And Dinner,,3.95,epcot/crepes-a-emporter
-2026-12-29,Holiday Kitchen - Season’s Eatings,EPCOT,Reuben Croquettes,Season's Eatings Holiday Kitchen - Festival of the Holidays Food Offerings,All Day,"with Pastrami, Sauerkraut, and Swiss Cheese featuring Kraft® Thousand Island Dressing",6.29,epcot/festival-favorites
-2026-12-29,Holiday Kitchen - Season’s Eatings,EPCOT,Holly Jolly Bánh Mì,Season's Eatings Holiday Kitchen - Festival of the Holidays Food Offerings,All Day,"Vietnamese-style Sandwich with Smoked Turkey, Cranberry-Chambord Liqueur Mayonnaise, Pickled Vegetables, Cucumbers, Fresno Chilis, and Cilantro",6.29,epcot/festival-favorites
-2026-12-29,Holiday Kitchen - Season’s Eatings,EPCOT,Cranberry-Almond Frangipane Bar,Season's Eatings Holiday Kitchen - Festival of the Holidays Food Offerings,All Day,"with Cranberry-Cherry Compote, Whipped Cream, and a Candied Orange Peel",4.99,epcot/festival-favorites
-2026-12-29,Holiday Kitchen - Season’s Eatings,EPCOT,Assorted Fountain Beverages,Season's Eatings Holiday Kitchen - Festival of the Holidays Beverage Offerings,All Day,,4.99,epcot/festival-favorites
-2026-12-29,Holiday Kitchen - Season’s Eatings,EPCOT,"Great Lakes Brewing Co Christmas Ale, Cleveland, OH",Season's Eatings Holiday Kitchen - Festival of the Holidays Beverages with Alcohol Offerings,All Day,,6.25,epcot/festival-favorites
-2026-12-29,Holiday Kitchen - Season’s Eatings,EPCOT,"Keel Farms Pecan Pie Hard Cider, Plant City, FL",Season's Eatings Holiday Kitchen - Festival of the Holidays Beverages with Alcohol Offerings,All Day,,6.25,epcot/festival-favorites
-2026-12-29,Holiday Kitchen - Season’s Eatings,EPCOT,"Southern Tier Brewing Company Black Forest Cake Imperial Stout, Lakewood, NY",Season's Eatings Holiday Kitchen - Festival of the Holidays Beverages with Alcohol Offerings,All Day,,6.25,epcot/festival-favorites
-2026-12-29,Holiday Kitchen - Season’s Eatings,EPCOT,Beverage Flight also available,Season's Eatings Holiday Kitchen - Festival of the Holidays Beverages with Alcohol Offerings,All Day,,13.50,epcot/festival-favorites
-2026-12-29,Holiday Kitchen - Season’s Eatings,EPCOT,Seasonal White Wine,Season's Eatings Holiday Kitchen - Festival of the Holidays Beverages with Alcohol Offerings,All Day,,7.50,epcot/festival-favorites
-2026-12-29,Holiday Kitchen - Season’s Eatings,EPCOT,Seasonal Red Wine,Season's Eatings Holiday Kitchen - Festival of the Holidays Beverages with Alcohol Offerings,All Day,,6.50,epcot/festival-favorites
+2026-12-29,Food Studio – Opening Bites,EPCOT,Soft-shell Crab Slider,Festival of the Arts Food Offerings,All Day,featuring HEINZ® Mango-Habanero Aïoli and Green Papaya Slaw on a Sweet Roll,7.99,epcot/festival-favorites
+2026-12-29,Food Studio – Opening Bites,EPCOT,Savannah Fries,Festival of the Arts Food Offerings,All Day,Polenta Fries with Tamarind Peri Peri Sauce and Kachumbari Slaw (Plant-Based Item),5.99,epcot/festival-favorites
+2026-12-29,Food Studio – Opening Bites,EPCOT,Enchanted Rose - Wonderful Walk of Colorful Cuisine,Festival of the Arts Food Offerings,All Day,Dark Chocolate Mousse Rose,6.99,epcot/festival-favorites
+2026-12-29,Food Studio – Opening Bites,EPCOT,"von Trapp Brewing Austrian-style Export Lager, Stowe, VT",Festival of the Arts Beverage with Alcohol Offerings,All Day,,6.25,epcot/festival-favorites
+2026-12-29,Food Studio – Opening Bites,EPCOT,"Barrel of Monks Saison of Love, Boca Raton, FL",Festival of the Arts Beverage with Alcohol Offerings,All Day,,6.25,epcot/festival-favorites
+2026-12-29,Food Studio – Opening Bites,EPCOT,"Southern Tier Brewing Company Salted Chocolate Pretzel Stout, Lakewood, NY",Festival of the Arts Beverage with Alcohol Offerings,All Day,,6.25,epcot/festival-favorites
+2026-12-29,Food Studio – Opening Bites,EPCOT,Beer Flight,Festival of the Arts Beverage with Alcohol Offerings,All Day,,13.50,epcot/festival-favorites
+2026-12-29,Food Studio – Opening Bites,EPCOT,"Charles Heidsieck Brut Réserve Champagne, Reims, France",Festival of the Arts Beverage with Alcohol Offerings,All Day,,12.00,epcot/festival-favorites
 2026-12-29,Gelateria Toscana,EPCOT,Gelati or Sorbetti in a Small Cup,Gelati e Sorbetti,Snack,,8.75,epcot/gelateria-toscana
 2026-12-29,Gelateria Toscana,EPCOT,Gelati or Sorbetti in a Medium Cup,Gelati e Sorbetti,Snack,,11.75,epcot/gelateria-toscana
 2026-12-29,Gelateria Toscana,EPCOT,Gelati or Sorbetti in a Waffle Cone,Gelati e Sorbetti,Snack,,9.75,epcot/gelateria-toscana
