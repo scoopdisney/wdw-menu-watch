@@ -176,7 +176,7 @@ Pulled,Restaurant,Park,Item,Category,MealPeriods,Description,Price,Source
 2026-12-30,Block & Hans,EPCOT,"Golden Road Brewing Mango Cart Wheat Ale- - Los Angeles, CA",Alcoholic Beverages,Bar – Lounge,,13.25,epcot/block-hans
 2026-12-30,Block & Hans,EPCOT,"Ciderboys Strawberry Magic Hard Cider - Steven's Point, WI",Alcoholic Beverages,Bar – Lounge,,14.00,epcot/block-hans
 2026-12-30,Block & Hans,EPCOT,"Owl's Brew Black Tea & Pineapple Hard Tea - New York, NY",Alcoholic Beverages,Bar – Lounge,,13.00,epcot/block-hans
-2026-12-30,Block & Hans,EPCOT,Cotton Candy Dream,Festival of the Arts Beverage Offerings - Available starting 1/15,Bar – Lounge,Frozen MinuteMaid® Premium Lemonade with Cotton Candy Syrup layered with Frozen MinuteMaid® Premium Lemonade with Raspberry Syrup,6.59,epcot/block-hans
+2026-12-30,Block & Hans,EPCOT,Cotton Candy Dream,Festival of the Arts Beverage Offerings - Available starting 1/15,Bar – Lounge,Frozen Minute Maid® Premium Lemonade with Cotton Candy Syrup layered with Frozen Minute Maid® Premium Lemonade with Raspberry Syrup,6.59,epcot/block-hans
 2026-12-30,La Cantina de San Angel,EPCOT,Arroz Bowl with Marinated Grilled Chicken,Entrées,Lunch And Dinner,"Rice bowl topped with grilled chicken, corn, spicy tomato salsa, pickled onions, queso fresco and cilantro",15.50,epcot/cantina-de-san-angel
 2026-12-30,La Cantina de San Angel,EPCOT,Arroz Bowl with Barbacoa Beef or Shrimp,Entrées,Lunch And Dinner,"Rice bowl topped with barbacoa beef, corn, spicy tomato salsa, pickled onions, queso fresco and cilantro or Rice bowl topped with Mexican corn breaded shrimp, corn, shredded cabbage, salsa verde, and a mango relish",15.95,epcot/cantina-de-san-angel
 2026-12-30,La Cantina de San Angel,EPCOT,Tacos de Barbacoa,Entrées,Lunch And Dinner,Shredded Beef on homemade Corn Tortillas topped with Red Salsa and Cilantro. Served with Rice and Black Beans with Queso Fresco,16.50,epcot/cantina-de-san-angel
@@ -822,9 +822,10 @@ Pulled,Restaurant,Park,Item,Category,MealPeriods,Description,Price,Source
 2026-12-30,Nine Dragons Restaurant,EPCOT,Spicy Ma La Happy Family,Entrées,Lunch; Dinner,"Stir-fried beef, shrimp, chicken, broccoli, carrot, red onion, dried chili pepper",32.00,epcot/nine-dragons-restaurant
 2026-12-30,Nine Dragons Restaurant,EPCOT,Vegetable Stir Fry,Entrées,Lunch; Dinner,"Seasonal vegetable, broccoli, carrot, tofu, white mushroom",25.00,epcot/nine-dragons-restaurant
 2026-12-30,Nine Dragons Restaurant,EPCOT,Spicy Honey Cauliflower,Entrées,Lunch; Dinner,"Deep-fried cauliflower, green onion, dried chili, spicy honey sauce",25.00,epcot/nine-dragons-restaurant
-2026-12-30,Nine Dragons Restaurant,EPCOT,Chocolate Hazelnut Crepe Cake,Desserts,Lunch; Dinner,Nine layers of light and soft crepes interlaced with delicate whipped cream,13.00,epcot/nine-dragons-restaurant
 2026-12-30,Nine Dragons Restaurant,EPCOT,Ube Cheesecake,Desserts,Lunch; Dinner,"made with cream cheese and real purple sweet potato, and complimented by a crustless bottom layer of vanilla cheesecake",14.00,epcot/nine-dragons-restaurant
+2026-12-30,Nine Dragons Restaurant,EPCOT,Golden Harvest Cake,Desserts,Lunch; Dinner,Banana Cake topped with Coconut Icing - delightful Vegan and Gluten-Free Treat,15.00,epcot/nine-dragons-restaurant
 2026-12-30,Nine Dragons Restaurant,EPCOT,Mango Pudding,Desserts,Lunch; Dinner,Hong Kong-style mango pudding served with evaporated milk,12.00,epcot/nine-dragons-restaurant
+2026-12-30,Nine Dragons Restaurant,EPCOT,Dragon Dream Delight,Desserts,Lunch; Dinner,"Choice of Soft Serve Ice Cream (Strawberry-Red Bean, Ube, or Swirl) with Tapioca Boba Pearls, Fortune Cookie, and Toffee Crumbles",14.00,epcot/nine-dragons-restaurant
 2026-12-30,Nine Dragons Restaurant,EPCOT,Crispy Honey Chicken,Kids' Menu,Lunch; Dinner,Served with egg fried rice,12.00,epcot/nine-dragons-restaurant
 2026-12-30,Nine Dragons Restaurant,EPCOT,Sweet-and-Sour Shrimp,Kids' Menu,Lunch; Dinner,Served with Lo Mein noodles,13.00,epcot/nine-dragons-restaurant
 2026-12-30,Nine Dragons Restaurant,EPCOT,Kid's Deluxe,Kids' Menu,Lunch; Dinner,"Shrimp and crispy chicken, side of carrot and broccoli, served with egg fried rice",15.00,epcot/nine-dragons-restaurant
@@ -1445,7 +1446,7 @@ Pulled,Restaurant,Park,Item,Category,MealPeriods,Description,Price,Source
 2026-12-30,Via Napoli Ristorante e Pizzeria,EPCOT,Tortellini,Paste,Lunch; Dinner,"stuffed pasta, sautéed pancetta, sweet peas, parmesan cheese cream sauce",30.00,epcot/via-napoli
 2026-12-30,Via Napoli Ristorante e Pizzeria,EPCOT,Spaghetti e Polpettine,Paste,Lunch; Dinner,tomato and homemade meatballs,29.00,epcot/via-napoli
 2026-12-30,Via Napoli Ristorante e Pizzeria,EPCOT,Penne Alla Bolognese,Paste,Lunch; Dinner,"penne pasta, beef, pork, and veal bolognese ragu topped with ricotta salata",28.00,epcot/via-napoli
-2026-12-30,Via Napoli Ristorante e Pizzeria,EPCOT,Manicotti,Paste,Lunch; Dinner,"tube pasta filled with ricotta cheese, pomodoro tomato sauce, béchamel cream sauce, toasted breadcrumbs, thyme, parmesan cheese, fresh basil",28.00,epcot/via-napoli
+2026-12-30,Via Napoli Ristorante e Pizzeria,EPCOT,Pork Chop Milanese,Paste,Lunch; Dinner,"thinly pounded bone-in pork chop, breaded & fried, topped with fresh arugula & parmesan, served with roasted rosemary potatoes",45.00,epcot/via-napoli
 2026-12-30,Via Napoli Ristorante e Pizzeria,EPCOT,Fettucine via Napoli,Paste,Lunch; Dinner,fettucine pasta tossed in a parmesan cream sauce. add chicken 8 | add shrimp 9,29.00,epcot/via-napoli
 2026-12-30,Via Napoli Ristorante e Pizzeria,EPCOT,Branzino*,Secondi,Lunch; Dinner,"mediterranean sea bass, lemon oil, sautéed green beans, cherry tomatoes",39.00,epcot/via-napoli
 2026-12-30,Via Napoli Ristorante e Pizzeria,EPCOT,Chicken Parmesan,Secondi,Lunch; Dinner,"traditionally prepared with house-made tomato sauce and fresh mozzarella cheese, served with spaghetti, tomato sauce",34.00,epcot/via-napoli
@@ -1470,6 +1471,10 @@ Pulled,Restaurant,Park,Item,Category,MealPeriods,Description,Price,Source
 2026-12-30,Via Napoli Ristorante e Pizzeria,EPCOT,Meat Lover Pizza - Individual,Pizze Speciali,Lunch; Dinner,"tomato sauce, mozzarella, italian spicy sausage, pancetta, parmacotto ham, pepperoni",26.00,epcot/via-napoli
 2026-12-30,Via Napoli Ristorante e Pizzeria,EPCOT,Meat Lover Pizza - Large,Pizze Speciali,Lunch; Dinner,"tomato sauce, mozzarella, italian spicy sausage, pancetta, parmacotto ham, pepperoni",45.00,epcot/via-napoli
 2026-12-30,Via Napoli Ristorante e Pizzeria,EPCOT,Meat Lover Pizza - Half Meter,Pizze Speciali,Lunch; Dinner,"tomato sauce, mozzarella, italian spicy sausage, pancetta, parmacotto ham, pepperoni",60.00,epcot/via-napoli
+2026-12-30,Via Napoli Ristorante e Pizzeria,EPCOT,Calabrian Chili Oil,Crust Dippers,Lunch; Dinner,,3.00,epcot/via-napoli
+2026-12-30,Via Napoli Ristorante e Pizzeria,EPCOT,Garlic Ricotta,Crust Dippers,Lunch; Dinner,,3.00,epcot/via-napoli
+2026-12-30,Via Napoli Ristorante e Pizzeria,EPCOT,Italian Creamy Herb Sauce,Crust Dippers,Lunch; Dinner,,3.00,epcot/via-napoli
+2026-12-30,Via Napoli Ristorante e Pizzeria,EPCOT,Dipper Trio,Crust Dippers,Lunch; Dinner,,7.50,epcot/via-napoli
 2026-12-30,Via Napoli Ristorante e Pizzeria,EPCOT,Tiramisù,Dolci (Desserts),Lunch; Dinner,"mascarpone cream, espresso coffee, lady fingers, and chocolate",14.00,epcot/via-napoli
 2026-12-30,Via Napoli Ristorante e Pizzeria,EPCOT,Cannolo Siciliano,Dolci (Desserts),Lunch; Dinner,"crisp pastry filled with sweet ricotta, chocolate, and candied orange",12.00,epcot/via-napoli
 2026-12-30,Via Napoli Ristorante e Pizzeria,EPCOT,Cannolo di Cioccolato e Nocciola,Dolci (Desserts),Lunch; Dinner,"chocolate-covered cannolo filled with hazelnut ricotta cream, garnished with hazelnuts",12.00,epcot/via-napoli
@@ -1490,11 +1495,10 @@ Pulled,Restaurant,Park,Item,Category,MealPeriods,Description,Price,Source
 2026-12-30,Via Napoli Ristorante e Pizzeria,EPCOT,Frozen Vulcano,Non-Alcoholic Beverages,Lunch; Dinner,"pina colada, strawberry puree, raspberry syrup",9.00,epcot/via-napoli
 2026-12-30,Via Napoli Ristorante e Pizzeria,EPCOT,Virgin Pina Colada,Non-Alcoholic Beverages,Lunch; Dinner,,8.00,epcot/via-napoli
 2026-12-30,Via Napoli Ristorante e Pizzeria,EPCOT,Sicily 75,Zero-Proof Cocktails,Lunch; Dinner,"Aplos Ease, alcohol removed prosecco, lemon juice",14.00,epcot/via-napoli
-2026-12-30,Via Napoli Ristorante e Pizzeria,EPCOT,Amalfi Refresher,Zero-Proof Cocktails,Lunch; Dinner,"Aplos Arise, pineapple juice, lime juice",14.00,epcot/via-napoli
+2026-12-30,Via Napoli Ristorante e Pizzeria,EPCOT,Amalfi Refresher,Zero-Proof Cocktails,Lunch; Dinner,"Aplos Arise, pineapple juice, lime juice, mint",14.00,epcot/via-napoli
 2026-12-30,Via Napoli Ristorante e Pizzeria,EPCOT,Espresso,Caffè,Lunch; Dinner,,5.00,epcot/via-napoli
 2026-12-30,Via Napoli Ristorante e Pizzeria,EPCOT,Double Espresso,Caffè,Lunch; Dinner,,7.00,epcot/via-napoli
 2026-12-30,Via Napoli Ristorante e Pizzeria,EPCOT,Cappuccino,Caffè,Lunch; Dinner,,6.00,epcot/via-napoli
-2026-12-30,Via Napoli Ristorante e Pizzeria,EPCOT,Limoncello Mule,Cocktails,Lunch; Dinner,"Wild Sardinia Vodka, Limoncello, peach puree, orange juice, pineapple juice, lime juice, ginger beer",20.00,epcot/via-napoli
 2026-12-30,Via Napoli Ristorante e Pizzeria,EPCOT,Americano,Cocktails,Lunch; Dinner,Gaspare Campari’s famous cocktail with sweet vermouth and club soda,18.00,epcot/via-napoli
 2026-12-30,Via Napoli Ristorante e Pizzeria,EPCOT,Sicilian Sunset,Cocktails,Lunch; Dinner,"vodka, orangecello, orange juice, pineapple juice, over shaved ice",18.00,epcot/via-napoli
 2026-12-30,Via Napoli Ristorante e Pizzeria,EPCOT,Via Vesuvio,Cocktails,Lunch; Dinner,"blood orange vodka, prosecco, raspberries",18.00,epcot/via-napoli
@@ -1506,6 +1510,7 @@ Pulled,Restaurant,Park,Item,Category,MealPeriods,Description,Price,Source
 2026-12-30,Via Napoli Ristorante e Pizzeria,EPCOT,Bellini,Cocktails,Lunch; Dinner,"peach purée, prosecco",17.00,epcot/via-napoli
 2026-12-30,Via Napoli Ristorante e Pizzeria,EPCOT,Lemon Drop,Cocktails,Lunch; Dinner,vodka and limoncello over shaved ice,17.00,epcot/via-napoli
 2026-12-30,Via Napoli Ristorante e Pizzeria,EPCOT,Strawberry Limoncello,Cocktails,Lunch; Dinner,served frozen with strawberry garnish,16.00,epcot/via-napoli
+2026-12-30,Via Napoli Ristorante e Pizzeria,EPCOT,Hugo Spritz,Cocktails,Lunch; Dinner,"St Germain, prosecco, splash of soda, mint",17.00,epcot/via-napoli
 2026-12-30,Via Napoli Ristorante e Pizzeria,EPCOT,Aperol Spritz,Cocktails,Lunch; Dinner,"Aperol, prosecco, splash of soda",16.00,epcot/via-napoli
 2026-12-30,Via Napoli Ristorante e Pizzeria,EPCOT,Tiramisù Martini,Cocktails,Lunch; Dinner,"vanilla vodka, Baileys, Kahlúa, espresso, cream, cocoa",18.00,epcot/via-napoli
 2026-12-30,Via Napoli Ristorante e Pizzeria,EPCOT,Espresso Martini,Cocktails,Lunch; Dinner,made with Lavazza espresso,18.00,epcot/via-napoli
