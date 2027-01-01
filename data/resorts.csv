@@ -11184,8 +11184,6 @@ Pulled,Restaurant,Park,Item,Category,MealPeriods,Description,Price,Source
 2027-01-01,Primo Piatto,Riviera Resort,Minute Maid® Grapefruit Juice,Beverages,Breakfast; Lunch; Dinner; Late Night Dining,,4.59,riviera-resort/primo-piatto
 2027-01-01,Primo Piatto,Riviera Resort,Vitamin D Milk Pint,Beverages,Breakfast; Lunch; Dinner; Late Night Dining,,3.79,riviera-resort/primo-piatto
 2027-01-01,Primo Piatto,Riviera Resort,DASANI® Bottled Water,Beverages,Breakfast; Lunch; Dinner; Late Night Dining,,4.25,riviera-resort/primo-piatto
-2027-01-01,Primo Piatto,Riviera Resort,Large Joffrey's™ Cold Brew Coffee with Sweet Cream,Beverages,Breakfast; Lunch; Dinner; Late Night Dining,,6.79,riviera-resort/primo-piatto
-2027-01-01,Primo Piatto,Riviera Resort,Joffrey's™ Cold Brew Coffee with Sweet Cream,Beverages,Breakfast; Lunch; Dinner; Late Night Dining,,6.29,riviera-resort/primo-piatto
 2027-01-01,Primo Piatto,Riviera Resort,Large Freshly Brewed Joffrey's Coffee™ Regular,Beverages,Breakfast; Lunch; Dinner; Late Night Dining,,5.29,riviera-resort/primo-piatto
 2027-01-01,Primo Piatto,Riviera Resort,Large Freshly Brewed Joffrey's Coffee™ Decaf,Beverages,Breakfast; Lunch; Dinner; Late Night Dining,,5.29,riviera-resort/primo-piatto
 2027-01-01,Primo Piatto,Riviera Resort,Large Hot Cocoa,Beverages,Breakfast; Lunch; Dinner; Late Night Dining,,5.29,riviera-resort/primo-piatto
@@ -11200,14 +11198,18 @@ Pulled,Restaurant,Park,Item,Category,MealPeriods,Description,Price,Source
 2027-01-01,Primo Piatto,Riviera Resort,Lowfat Milk,Beverages,Breakfast; Lunch; Dinner; Late Night Dining,,2.59,riviera-resort/primo-piatto
 2027-01-01,Primo Piatto,Riviera Resort,Small Minute Maid® Apple Juice,Beverages,Breakfast; Lunch; Dinner; Late Night Dining,6-oz Carton,2.59,riviera-resort/primo-piatto
 2027-01-01,Primo Piatto,Riviera Resort,Small Chocolate Milk,Beverages,Breakfast; Lunch; Dinner; Late Night Dining,,2.59,riviera-resort/primo-piatto
-2027-01-01,Primo Piatto,Riviera Resort,Large Caffe Mocha,Specialty Coffees,Breakfast; Lunch; Dinner; Late Night Dining,Featuring Joffrey’s Coffee™,7.29,riviera-resort/primo-piatto
 2027-01-01,Primo Piatto,Riviera Resort,Large Caffé Latte,Specialty Coffees,Breakfast; Lunch; Dinner; Late Night Dining,Featuring Joffrey’s Coffee™,6.79,riviera-resort/primo-piatto
+2027-01-01,Primo Piatto,Riviera Resort,Large Caffe Mocha,Specialty Coffees,Breakfast; Lunch; Dinner; Late Night Dining,Featuring Joffrey’s Coffee™,7.29,riviera-resort/primo-piatto
 2027-01-01,Primo Piatto,Riviera Resort,Large Cappuccino,Specialty Coffees,Breakfast; Lunch; Dinner; Late Night Dining,Featuring Joffrey’s Coffee™,6.79,riviera-resort/primo-piatto
+2027-01-01,Primo Piatto,Riviera Resort,Large Joffrey's™ Cold Brew Coffee with Sweet Cream,Specialty Coffees,Breakfast; Lunch; Dinner; Late Night Dining,,6.79,riviera-resort/primo-piatto
+2027-01-01,Primo Piatto,Riviera Resort,Joffrey's™ Cold Brew Coffee with Sweet Cream,Specialty Coffees,Breakfast; Lunch; Dinner; Late Night Dining,,6.29,riviera-resort/primo-piatto
 2027-01-01,Primo Piatto,Riviera Resort,Large Americano,Specialty Coffees,Breakfast; Lunch; Dinner; Late Night Dining,Featuring Joffrey's Coffee™,6.19,riviera-resort/primo-piatto
+2027-01-01,Primo Piatto,Riviera Resort,Large Joffrey's™ Cold Brew Coffee,Specialty Coffees,Breakfast; Lunch; Dinner; Late Night Dining,,5.99,riviera-resort/primo-piatto
+2027-01-01,Primo Piatto,Riviera Resort,Espresso Macchiato,Specialty Coffees,Breakfast; Lunch; Dinner; Late Night Dining,"A masterful mix of Joffrey's Coffee™ 100% Specialty Grade Arabica Beans from Central America, South America and Africa are fired to a full city roast to produce the bittersweet flavor and pleasant aftertaste you want and thick Crema your cup should never be without",5.99,riviera-resort/primo-piatto
 2027-01-01,Primo Piatto,Riviera Resort,Caffè Latte,Specialty Coffees,Breakfast; Lunch; Dinner; Late Night Dining,"Hand-crafted, Fresh-pulled shot of Joffrey's Coffee™ 100% Specialty Grade Arabica Beans fused with Steamed Milk",5.49,riviera-resort/primo-piatto
 2027-01-01,Primo Piatto,Riviera Resort,Caffè Mocha,Specialty Coffees,Breakfast; Lunch; Dinner; Late Night Dining,"Hand-crafted, Fresh-pulled shot of Joffrey's Coffee™ 100% Specialty Grade Arabica Beans blended with Rich Mocha and Steamed Milk",5.99,riviera-resort/primo-piatto
 2027-01-01,Primo Piatto,Riviera Resort,Cappuccino,Specialty Coffees,Breakfast; Lunch; Dinner; Late Night Dining,"Hand-crafted, fresh-pulled shot of Joffrey's Coffee® 100% Specialty Grade Arabica Beans blended with the Velvety Microfoam Steamed Milk",5.49,riviera-resort/primo-piatto
-2027-01-01,Primo Piatto,Riviera Resort,Espresso Macchiato,Specialty Coffees,Breakfast; Lunch; Dinner; Late Night Dining,"A masterful mix of Joffrey's Coffee™ 100% Specialty Grade Arabica Beans from Central America, South America and Africa are fired to a full city roast to produce the bittersweet flavor and pleasant aftertaste you want and thick Crema your cup should never be without",5.99,riviera-resort/primo-piatto
+2027-01-01,Primo Piatto,Riviera Resort,Joffrey's™ Cold Brew Coffee,Specialty Coffees,Breakfast; Lunch; Dinner; Late Night Dining,,5.49,riviera-resort/primo-piatto
 2027-01-01,Primo Piatto,Riviera Resort,Double Espresso,Specialty Coffees,Breakfast; Lunch; Dinner; Late Night Dining,,4.99,riviera-resort/primo-piatto
 2027-01-01,Primo Piatto,Riviera Resort,Americano,Specialty Coffees,Breakfast; Lunch; Dinner; Late Night Dining,Featuring Joffrey's Coffee™,4.99,riviera-resort/primo-piatto
 2027-01-01,Primo Piatto,Riviera Resort,Stella Artois Euro Lager – Belgium,Beer,Breakfast; Lunch; Dinner; Late Night Dining,"14.9 oz Can - Golden-colored with flavors that are dry, clean, crisp, and refreshing with subtle bitterness",12.00,riviera-resort/primo-piatto
