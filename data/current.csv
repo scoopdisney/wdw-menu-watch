@@ -169,7 +169,6 @@ Pulled,Restaurant,Park,Item,Category,MealPeriods,Description,Price,Source
 2027-01-02,Cinderella's Royal Table,Magic Kingdom,"Heineken 0.0 (Non-Alcoholic) Zoeterwoude, Netherlands",Beer,Lunch; Dinner,,10.00,magic-kingdom/cinderella-royal-table
 2027-01-02,Cinderella's Royal Table,Magic Kingdom,Dinner Price per Adult,Fairytale Dining Dinner Pricing at Cinderella's Royal Table,Dinner,"$92 per adult, plus tax and gratuity",92.00,magic-kingdom/cinderella-royal-table
 2027-01-02,Cinderella's Royal Table,Magic Kingdom,Dinner Price per Child,Fairytale Dining Dinner Pricing at Cinderella's Royal Table,Dinner,"$57 per child (Ages 3-9), plus tax and gratuity",57.00,magic-kingdom/cinderella-royal-table
-2027-01-02,Columbia Harbour House,Magic Kingdom,Gingerbread Cake,Holiday Features,Lunch And Dinner,"Tree-shaped Gingerbread Chiffon Cake with Cream Cheese Frosting, Whipped Dulce de Leche Panna Cotta, Crispy Pearls, and Chocolate Piece",6.49,magic-kingdom/columbia-harbour-house
 2027-01-02,Columbia Harbour House,Magic Kingdom,Lobster Roll,Entrées,Lunch And Dinner,"Chilled Lobster, Mayonnaise, New England-style Bun, French Fries",19.99,magic-kingdom/columbia-harbour-house
 2027-01-02,Columbia Harbour House,Magic Kingdom,Maple-Mustard Glazed Salmon,Entrées,Lunch And Dinner,Served with White Rice and Roasted Green Beans,15.79,magic-kingdom/columbia-harbour-house
 2027-01-02,Columbia Harbour House,Magic Kingdom,Grilled Shrimp,Entrées,Lunch And Dinner,Served with White Rice and Roasted Green Beans,14.49,magic-kingdom/columbia-harbour-house
@@ -421,7 +420,6 @@ Pulled,Restaurant,Park,Item,Category,MealPeriods,Description,Price,Source
 2027-01-02,Jungle Navigation Co. LTD Skipper Canteen,Magic Kingdom,Junior Skip's Macaroni & Cheese,Allergy-Friendly Kids' Create-Your-Own Entrées (choose one),Lunch; Dinner,"Served with choice of two (2) Selections and choice of Small Lowfat Milk, Small Dasani® Water, or Small Minute Maid® Apple Juice (For Egg, Fish/Shellfish, Peanut/Tree Nut, and Sesame Allergies)",12.00,magic-kingdom/jungle-navigation-skipper-canteen
 2027-01-02,Jungle Navigation Co. LTD Skipper Canteen,Magic Kingdom,Chef Tandaji's Crispy Chicken,Allergy-Friendly Kids' Create-Your-Own Entrées (choose one),Lunch; Dinner,"Served with choice of two (2) Selections and choice of Small Lowfat Milk, Small Dasani® Water, or Small Minute Maid® Apple Juice (For Fish/Shellfish, Milk, Peanut/Tree Nut Allergies)",13.00,magic-kingdom/jungle-navigation-skipper-canteen
 2027-01-02,Jungle Navigation Co. LTD Skipper Canteen,Magic Kingdom,Grilled Chicken,Allergy-Friendly Kids' Create-Your-Own Entrées (choose one),Lunch; Dinner,"Grilled Chicken (For Gluten/Wheat, Egg, Fish/Shellfish, Milk, Peanut/Tree Nut, Sesame, Soy Allergies)",13.00,magic-kingdom/jungle-navigation-skipper-canteen
-2027-01-02,Liberty Square Market,Magic Kingdom,Mickey Whoopie Pie,Holiday Features,Snack,Flourless Chocolate Cake sandwiched with Marshmallow-Mint Buttercream (Plant-Based),6.79,magic-kingdom/liberty-square-market
 2027-01-02,Liberty Square Market,Magic Kingdom,Turkey Leg,Entrées,Snack,(served after 11:00am),14.99,magic-kingdom/liberty-square-market
 2027-01-02,Liberty Square Market,Magic Kingdom,All-Beef Hot Dog,Entrées,Snack,(Served after 11:00am),9.79,magic-kingdom/liberty-square-market
 2027-01-02,Liberty Square Market,Magic Kingdom,Chocolate Chip Cookie,Snacks,Snack,,4.79,magic-kingdom/liberty-square-market
@@ -604,7 +602,7 @@ Pulled,Restaurant,Park,Item,Category,MealPeriods,Description,Price,Source
 2027-01-02,Pinocchio Village Haus,Magic Kingdom,DASANI® Bottled Water,Beverages,Lunch And Dinner,,4.25,magic-kingdom/pinocchio-village-haus
 2027-01-02,Pinocchio Village Haus,Magic Kingdom,Small Chocolate Milk,Beverages,Lunch And Dinner,,2.29,magic-kingdom/pinocchio-village-haus
 2027-01-02,Pinocchio Village Haus,Magic Kingdom,Lowfat Milk,Beverages,Lunch And Dinner,,2.59,magic-kingdom/pinocchio-village-haus
-2027-01-02,Plaza Ice Cream Parlor,Magic Kingdom,Gingerbread Milkshake,Holiday Features,Snack,"Vanilla Milkshake, Gingerbread Syrup, Whipped Cream, Gingersnap Crumbs, Chocolate Gingerbread Man",9.49,magic-kingdom/plaza-ice-cream-parlor
+2027-01-02,Plaza Ice Cream Parlor,Magic Kingdom,Brownie Sundae,Featured Offerings,Snack,"Brownie served with Hot Fudge, Whipped Cream, Cherry, and your choice of Two Hand-scoops of Ice Cream",9.29,magic-kingdom/plaza-ice-cream-parlor
 2027-01-02,Plaza Ice Cream Parlor,Magic Kingdom,All-American Sundae,Desserts,Snack,"Old-fashioned Vanilla and Chocolate Ice Cream with Hot Fudge, Peanut Butter Drizzle, Whipped Cream and a Cherry",8.29,magic-kingdom/plaza-ice-cream-parlor
 2027-01-02,Plaza Ice Cream Parlor,Magic Kingdom,Brownie Sundae,Desserts,Snack,"Brownie served with Hot Fudge, Whipped Cream, Cherry, and your choice of Two Hand-scoops of Ice Cream",9.29,magic-kingdom/plaza-ice-cream-parlor
 2027-01-02,Plaza Ice Cream Parlor,Magic Kingdom,The Plaza Ice Cream Sundae,Desserts,Snack,"Hot Fudge, Whipped Cream and a Cherry served in a Freshly Made Waffle Bowl with your choice of Two Hand-scoops of Ice Cream",9.29,magic-kingdom/plaza-ice-cream-parlor
@@ -621,10 +619,6 @@ Pulled,Restaurant,Park,Item,Category,MealPeriods,Description,Price,Source
 2027-01-02,Plaza Ice Cream Parlor,Magic Kingdom,Ice Cream Float,Beverages,Snack,"With Coca-Cola®, Barq's® Root Beer, or Fanta® Orange and your choice of Hand-scooped Ice Cream",6.99,magic-kingdom/plaza-ice-cream-parlor
 2027-01-02,Plaza Ice Cream Parlor,Magic Kingdom,Assorted Bottled Beverages,Beverages,Snack,"Coca-Cola®, Diet Coke®, Sprite®",5.50,magic-kingdom/plaza-ice-cream-parlor
 2027-01-02,Plaza Ice Cream Parlor,Magic Kingdom,DASANI® Bottled Water,Beverages,Snack,,4.25,magic-kingdom/plaza-ice-cream-parlor
-2027-01-02,The Plaza Restaurant,Magic Kingdom,Classic Reuben Sandwich,Holiday Features,Lunch; Dinner,"Sauerkraut, Swiss Cheese, Thousand Island Dressing, Griddled Rye",26.00,magic-kingdom/plaza-restaurant
-2027-01-02,The Plaza Restaurant,Magic Kingdom,Merry Berry Cosmopolitan,Holiday Features,Lunch; Dinner,"Grainger's Deluxe Organic Vanilla Vodka, Cointreau Liqueur, Cranberry and Lime Juices garnished with a Sugar Rim",18.00,magic-kingdom/plaza-restaurant
-2027-01-02,The Plaza Restaurant,Magic Kingdom,Red Velvet Cheesecake,Holiday Features,Lunch; Dinner,Red Velvet Cake topped with Vanilla Swirl Cheesecake,11.00,magic-kingdom/plaza-restaurant
-2027-01-02,The Plaza Restaurant,Magic Kingdom,Santa’s Floridian Pulled Pork Sandwich,Holiday Features,Lunch; Dinner,"Shredded Cabbage, Roasted Pineapple Chutney, Sweet-and-spicy Barbecue Sauce, Griddled Bun",19.00,magic-kingdom/plaza-restaurant
 2027-01-02,The Plaza Restaurant,Magic Kingdom,Loaded Fries,Appetizers,Lunch; Dinner,"Crispy Fries, Melted Cheddar, Bacon, Green Onion, Ranch",16.00,magic-kingdom/plaza-restaurant
 2027-01-02,The Plaza Restaurant,Magic Kingdom,Green Salad,Appetizers,Lunch; Dinner,"Sliced Cucumbers, Tomatoes, Balsamic Vinaigrette",10.00,magic-kingdom/plaza-restaurant
 2027-01-02,The Plaza Restaurant,Magic Kingdom,Beer-battered Onion Rings,Appetizers,Lunch; Dinner,"Mild Horseradish, Ranch Dipping Sauce",12.00,magic-kingdom/plaza-restaurant
@@ -660,6 +654,9 @@ Pulled,Restaurant,Park,Item,Category,MealPeriods,Description,Price,Source
 2027-01-02,The Plaza Restaurant,Magic Kingdom,Sunrise Margarita,Specialty Cocktails,Lunch; Dinner,"Teremana Blanco Tequila, Grand Marnier Liqueur, Agave, Lime, Hella Cocktail Co. Smoked Chili Bitters",19.00,magic-kingdom/plaza-restaurant
 2027-01-02,The Plaza Restaurant,Magic Kingdom,Cold Brew Martini,Specialty Cocktails,Lunch; Dinner,"Kōloa Kauaʻi Cacao Rum, Tia Maria Liqueur, Joffrey’s™ Cold Brew Coffee",18.00,magic-kingdom/plaza-restaurant
 2027-01-02,The Plaza Restaurant,Magic Kingdom,House-made White Sangria,Specialty Cocktails,Lunch; Dinner,Indaba Sauvignon Blanc with Pineapple Juice and Fruit,14.00,magic-kingdom/plaza-restaurant
+2027-01-02,The Plaza Restaurant,Magic Kingdom,Classic Reuben Sandwich,Holiday Features,Lunch; Dinner,"Sauerkraut, Swiss Cheese, Russian dressing, Griddled Rye, Dill Pickle (for Fish/Shellfish, Peanut/Tree Nut, Sesame and Soy Allergies)",26.00,magic-kingdom/plaza-restaurant
+2027-01-02,The Plaza Restaurant,Magic Kingdom,Red Velvet Cheesecake,Holiday Features,Lunch; Dinner,"Red Velvet Cake topped with Vanilla Swirl Cheesecake (For Fish/Shellfish, Peanut/Tree Nut, Sesame Allergies)",11.00,magic-kingdom/plaza-restaurant
+2027-01-02,The Plaza Restaurant,Magic Kingdom,Santa’s Floridian Pulled Pork Sandwich,Holiday Features,Lunch; Dinner,"Shredded Cabbage, Roasted Pineapple Chutney, Sweet-spicy Barbecue Sauce, Allergy-friendly Bun, Dill Pickle (For Gluten/Wheat, Fish, Peanut/Tree Nut, Sesame and Soy Allergies)",19.00,magic-kingdom/plaza-restaurant
 2027-01-02,The Plaza Restaurant,Magic Kingdom,Loaded Fries,Allergy-Friendly Appetizers,Lunch; Dinner,"Crispy Fries, Melted Cheddar, Bacon, Green Onion, Ranch (For Gluten/Wheat, Egg, Fish/Shellfish, Peanut/Tree Nut, Sesame Allergies)",16.00,magic-kingdom/plaza-restaurant
 2027-01-02,The Plaza Restaurant,Magic Kingdom,Green Salad,Allergy-Friendly Appetizers,Lunch; Dinner,"Sliced Cucumbers, Tomatoes, Balsamic Vinaigrette (For Gluten/Wheat, Egg, Fish/Shellfish, Milk, Peanut/Tree Nut, Sesame, Soy Allergies)",10.00,magic-kingdom/plaza-restaurant
 2027-01-02,The Plaza Restaurant,Magic Kingdom,Beer-battered Onion Rings,Allergy-Friendly Appetizers,Lunch; Dinner,"Mild Horseradish, Ranch Dipping Sauce (For Fish/Shellfish, Peanut/Tree Nut, Sesame Allergies)",12.00,magic-kingdom/plaza-restaurant
@@ -14357,35 +14354,6 @@ Pulled,Restaurant,Park,Item,Category,MealPeriods,Description,Price,Source
 2027-01-02,Siestas Cantina,Coronado Springs Resort,Cancun Colada,Frozen: Available 10am - 10pm,Pool Bar,"Don Q Coconut Rum, Amaretto, Pineapple, Coconut & Passion Fruit Puree",16.00,coronado-springs-resort/siestas-cantina
 2027-01-02,Siestas Cantina,Coronado Springs Resort,Lava Flow,Frozen: Available 10am - 10pm,Pool Bar,Our layered blend of our Cancun Colada and Besito Daquiri,17.00,coronado-springs-resort/siestas-cantina
 2027-01-02,Siestas Cantina,Coronado Springs Resort,Abuelita's Mudslide,Frozen: Available 10am - 10pm,Pool Bar,"A frozen twist on Mexican hot chocolate, blending vodka, Kahlúa, and RumChata with rich mocha, vanilla, and cinnamon.",17.00,coronado-springs-resort/siestas-cantina
-2027-01-02,Barcelona Lounge,Coronado Springs Resort,Mickey Churro Cinnamon Roll,Snacks,Breakfast,Topped with Icing,7.99,coronado-springs-resort/barcelona-lounge
-2027-01-02,Barcelona Lounge,Coronado Springs Resort,Guava and Cheese Quesito,Snacks,Breakfast,,5.29,coronado-springs-resort/barcelona-lounge
-2027-01-02,Barcelona Lounge,Coronado Springs Resort,Dulce de Leche-filled Sugar Cookie,Snacks,Breakfast,,5.29,coronado-springs-resort/barcelona-lounge
-2027-01-02,Barcelona Lounge,Coronado Springs Resort,Banana Loaf,Snacks,Breakfast,,5.99,coronado-springs-resort/barcelona-lounge
-2027-01-02,Barcelona Lounge,Coronado Springs Resort,Blueberry Muffin,Snacks,Breakfast,,4.99,coronado-springs-resort/barcelona-lounge
-2027-01-02,Barcelona Lounge,Coronado Springs Resort,Valencia Blueberry Scone,Snacks,Breakfast,,4.79,coronado-springs-resort/barcelona-lounge
-2027-01-02,Barcelona Lounge,Coronado Springs Resort,Croissant,Snacks,Breakfast,,4.79,coronado-springs-resort/barcelona-lounge
-2027-01-02,Barcelona Lounge,Coronado Springs Resort,Chocolate Chip Cookie,Snacks,Breakfast,,4.79,coronado-springs-resort/barcelona-lounge
-2027-01-02,Barcelona Lounge,Coronado Springs Resort,Assorted Pastries,Snacks,Breakfast,,3.49,coronado-springs-resort/barcelona-lounge
-2027-01-02,Barcelona Lounge,Coronado Springs Resort,Fresh Fruit,Snacks,Breakfast,,4.19,coronado-springs-resort/barcelona-lounge
-2027-01-02,Barcelona Lounge,Coronado Springs Resort,Breakfast Wrap,Entrées,Breakfast,,8.29,coronado-springs-resort/barcelona-lounge
-2027-01-02,Barcelona Lounge,Coronado Springs Resort,"Ham, Egg, and Cheese Croissant",Entrées,Breakfast,,7.29,coronado-springs-resort/barcelona-lounge
-2027-01-02,Barcelona Lounge,Coronado Springs Resort,Café Bombon,Spanish Coffee,Breakfast,"Espresso, Sweetened Condensed Milk",5.79,coronado-springs-resort/barcelona-lounge
-2027-01-02,Barcelona Lounge,Coronado Springs Resort,Cortado,Spanish Coffee,Breakfast,"Espresso, Dash of Steamed Milk",5.79,coronado-springs-resort/barcelona-lounge
-2027-01-02,Barcelona Lounge,Coronado Springs Resort,Café Carajillo (with Alcohol),Spanish Coffee,Breakfast,"Espresso, Agustín Blázquez Felipe II Solera Reserva Brandy",14.00,coronado-springs-resort/barcelona-lounge
-2027-01-02,Barcelona Lounge,Coronado Springs Resort,Gibraltar,Spanish Coffee,Breakfast,A Grande Cortado,6.49,coronado-springs-resort/barcelona-lounge
-2027-01-02,Barcelona Lounge,Coronado Springs Resort,Barraquito (with Alcohol),Spanish Coffee,Breakfast,"Espresso, Licor 43 Liqueur, Sweetened Condensed Milk, Foamed Milk, Lemon Zest",9.75,coronado-springs-resort/barcelona-lounge
-2027-01-02,Barcelona Lounge,Coronado Springs Resort,Café Con Leche,Spanish Coffee,Breakfast,"Espresso, Warm Milk",5.79,coronado-springs-resort/barcelona-lounge
-2027-01-02,Barcelona Lounge,Coronado Springs Resort,Coffee (Regular or Decaf),Classic Coffee,Breakfast,Large Coffee 5.29,4.99,coronado-springs-resort/barcelona-lounge
-2027-01-02,Barcelona Lounge,Coronado Springs Resort,Double Espresso,Classic Coffee,Breakfast,,4.99,coronado-springs-resort/barcelona-lounge
-2027-01-02,Barcelona Lounge,Coronado Springs Resort,Americano,Classic Coffee,Breakfast,Large Americano 6.29,5.19,coronado-springs-resort/barcelona-lounge
-2027-01-02,Barcelona Lounge,Coronado Springs Resort,Cappuccino,Classic Coffee,Breakfast,Large Cappuccino 6.79,5.49,coronado-springs-resort/barcelona-lounge
-2027-01-02,Barcelona Lounge,Coronado Springs Resort,Caffè Latte,Classic Coffee,Breakfast,Large Caffè Latte 6.79,5.49,coronado-springs-resort/barcelona-lounge
-2027-01-02,Barcelona Lounge,Coronado Springs Resort,Cold Brew,Classic Coffee,Breakfast,Large Cold Brew 5.79,5.29,coronado-springs-resort/barcelona-lounge
-2027-01-02,Barcelona Lounge,Coronado Springs Resort,Cold Brew with Sweet Cream,Classic Coffee,Breakfast,Large Cold Brew with Sweet Cream 6.79,6.29,coronado-springs-resort/barcelona-lounge
-2027-01-02,Barcelona Lounge,Coronado Springs Resort,Nitro Cold Brew,Classic Coffee,Breakfast,,5.99,coronado-springs-resort/barcelona-lounge
-2027-01-02,Barcelona Lounge,Coronado Springs Resort,Frozen Cold Brew Mocha,Classic Coffee,Breakfast,,6.49,coronado-springs-resort/barcelona-lounge
-2027-01-02,Barcelona Lounge,Coronado Springs Resort,Twinings® Hot Tea,Beverages,Breakfast,Large Twinings® Hot Tea 5.29,4.99,coronado-springs-resort/barcelona-lounge
-2027-01-02,Barcelona Lounge,Coronado Springs Resort,Hot Cocoa by Joffrey's™,Beverages,Breakfast,Large Hot Cocoa by Joffrey's™ 5.29,4.99,coronado-springs-resort/barcelona-lounge
 2027-01-02,Barcelona Lounge,Coronado Springs Resort,A Taste of Barcelona,Appetizers,Lounge,"Marinated Manchego, Aceitunas, and Marcona Almonds",16.00,coronado-springs-resort/barcelona-lounge
 2027-01-02,Barcelona Lounge,Coronado Springs Resort,Spanish Artisanal Cheeses,Appetizers,Lounge,Marcona Almonds and Membrillo Paste,14.00,coronado-springs-resort/barcelona-lounge
 2027-01-02,Barcelona Lounge,Coronado Springs Resort,‘Aceitunas’ Marinated Olives,Appetizers,Lounge,"Citrus, Garlic, and Crushed Red Pepper (Plant-based)",8.00,coronado-springs-resort/barcelona-lounge
@@ -14432,6 +14400,35 @@ Pulled,Restaurant,Park,Item,Category,MealPeriods,Description,Price,Source
 2027-01-02,Barcelona Lounge,Coronado Springs Resort,Reposado Espresso Martini,Specialty Cocktails,Lounge,"Flecha Azul Reposado Tequila, Tia Maria Cold Brew Coffee Liqueur, Joffrey’s™ Cold Brew Coffee",18.00,coronado-springs-resort/barcelona-lounge
 2027-01-02,Barcelona Lounge,Coronado Springs Resort,Sangría Blanco,Specialty Cocktails,Lounge,"Viña Borgia Macabeo, Torres Magdala Naranjas del Mediterráneo Liqueur, St-Germain Elderflower Liqueur, Passion Fruit, Lemon",17.00,coronado-springs-resort/barcelona-lounge
 2027-01-02,Barcelona Lounge,Coronado Springs Resort,"3 Daughters Blood Orange Hard Cider - St. Petersburg, FL",Sweet Wines,Lounge,,12.50,coronado-springs-resort/barcelona-lounge
+2027-01-02,Barcelona Lounge,Coronado Springs Resort,Mickey Churro Cinnamon Roll,Snacks,Breakfast,Topped with Icing,7.99,coronado-springs-resort/barcelona-lounge
+2027-01-02,Barcelona Lounge,Coronado Springs Resort,Guava and Cheese Quesito,Snacks,Breakfast,,5.29,coronado-springs-resort/barcelona-lounge
+2027-01-02,Barcelona Lounge,Coronado Springs Resort,Dulce de Leche-filled Sugar Cookie,Snacks,Breakfast,,5.29,coronado-springs-resort/barcelona-lounge
+2027-01-02,Barcelona Lounge,Coronado Springs Resort,Banana Loaf,Snacks,Breakfast,,5.99,coronado-springs-resort/barcelona-lounge
+2027-01-02,Barcelona Lounge,Coronado Springs Resort,Blueberry Muffin,Snacks,Breakfast,,4.99,coronado-springs-resort/barcelona-lounge
+2027-01-02,Barcelona Lounge,Coronado Springs Resort,Valencia Blueberry Scone,Snacks,Breakfast,,4.79,coronado-springs-resort/barcelona-lounge
+2027-01-02,Barcelona Lounge,Coronado Springs Resort,Croissant,Snacks,Breakfast,,4.79,coronado-springs-resort/barcelona-lounge
+2027-01-02,Barcelona Lounge,Coronado Springs Resort,Chocolate Chip Cookie,Snacks,Breakfast,,4.79,coronado-springs-resort/barcelona-lounge
+2027-01-02,Barcelona Lounge,Coronado Springs Resort,Assorted Pastries,Snacks,Breakfast,,3.49,coronado-springs-resort/barcelona-lounge
+2027-01-02,Barcelona Lounge,Coronado Springs Resort,Fresh Fruit,Snacks,Breakfast,,4.19,coronado-springs-resort/barcelona-lounge
+2027-01-02,Barcelona Lounge,Coronado Springs Resort,Breakfast Wrap,Entrées,Breakfast,,8.29,coronado-springs-resort/barcelona-lounge
+2027-01-02,Barcelona Lounge,Coronado Springs Resort,"Ham, Egg, and Cheese Croissant",Entrées,Breakfast,,7.29,coronado-springs-resort/barcelona-lounge
+2027-01-02,Barcelona Lounge,Coronado Springs Resort,Café Bombon,Spanish Coffee,Breakfast,"Espresso, Sweetened Condensed Milk",5.79,coronado-springs-resort/barcelona-lounge
+2027-01-02,Barcelona Lounge,Coronado Springs Resort,Cortado,Spanish Coffee,Breakfast,"Espresso, Dash of Steamed Milk",5.79,coronado-springs-resort/barcelona-lounge
+2027-01-02,Barcelona Lounge,Coronado Springs Resort,Café Carajillo (with Alcohol),Spanish Coffee,Breakfast,"Espresso, Agustín Blázquez Felipe II Solera Reserva Brandy",14.00,coronado-springs-resort/barcelona-lounge
+2027-01-02,Barcelona Lounge,Coronado Springs Resort,Gibraltar,Spanish Coffee,Breakfast,A Grande Cortado,6.49,coronado-springs-resort/barcelona-lounge
+2027-01-02,Barcelona Lounge,Coronado Springs Resort,Barraquito (with Alcohol),Spanish Coffee,Breakfast,"Espresso, Licor 43 Liqueur, Sweetened Condensed Milk, Foamed Milk, Lemon Zest",9.75,coronado-springs-resort/barcelona-lounge
+2027-01-02,Barcelona Lounge,Coronado Springs Resort,Café Con Leche,Spanish Coffee,Breakfast,"Espresso, Warm Milk",5.79,coronado-springs-resort/barcelona-lounge
+2027-01-02,Barcelona Lounge,Coronado Springs Resort,Coffee (Regular or Decaf),Classic Coffee,Breakfast,Large Coffee 5.29,4.99,coronado-springs-resort/barcelona-lounge
+2027-01-02,Barcelona Lounge,Coronado Springs Resort,Double Espresso,Classic Coffee,Breakfast,,4.99,coronado-springs-resort/barcelona-lounge
+2027-01-02,Barcelona Lounge,Coronado Springs Resort,Americano,Classic Coffee,Breakfast,Large Americano 6.29,5.19,coronado-springs-resort/barcelona-lounge
+2027-01-02,Barcelona Lounge,Coronado Springs Resort,Cappuccino,Classic Coffee,Breakfast,Large Cappuccino 6.79,5.49,coronado-springs-resort/barcelona-lounge
+2027-01-02,Barcelona Lounge,Coronado Springs Resort,Caffè Latte,Classic Coffee,Breakfast,Large Caffè Latte 6.79,5.49,coronado-springs-resort/barcelona-lounge
+2027-01-02,Barcelona Lounge,Coronado Springs Resort,Cold Brew,Classic Coffee,Breakfast,Large Cold Brew 5.79,5.29,coronado-springs-resort/barcelona-lounge
+2027-01-02,Barcelona Lounge,Coronado Springs Resort,Cold Brew with Sweet Cream,Classic Coffee,Breakfast,Large Cold Brew with Sweet Cream 6.79,6.29,coronado-springs-resort/barcelona-lounge
+2027-01-02,Barcelona Lounge,Coronado Springs Resort,Nitro Cold Brew,Classic Coffee,Breakfast,,5.99,coronado-springs-resort/barcelona-lounge
+2027-01-02,Barcelona Lounge,Coronado Springs Resort,Frozen Cold Brew Mocha,Classic Coffee,Breakfast,,6.49,coronado-springs-resort/barcelona-lounge
+2027-01-02,Barcelona Lounge,Coronado Springs Resort,Twinings® Hot Tea,Beverages,Breakfast,Large Twinings® Hot Tea 5.29,4.99,coronado-springs-resort/barcelona-lounge
+2027-01-02,Barcelona Lounge,Coronado Springs Resort,Hot Cocoa by Joffrey's™,Beverages,Breakfast,Large Hot Cocoa by Joffrey's™ 5.29,4.99,coronado-springs-resort/barcelona-lounge
 2027-01-02,Dahlia Lounge,Coronado Springs Resort,Serrano Manchego Sliders*,Tapas,Bar – Lounge,"Serrano Ham, Manchego, Sweet Pepper Relish, and Brioche Bun",17.00,coronado-springs-resort/dahlia-lounge
 2027-01-02,Dahlia Lounge,Coronado Springs Resort,Chicken Wings,Tapas,Bar – Lounge,Crispy Chicken Wings tossed in Harissa-Honey Glaze,15.00,coronado-springs-resort/dahlia-lounge
 2027-01-02,Dahlia Lounge,Coronado Springs Resort,Shrimp Pil Pil,Tapas,Bar – Lounge,"Ají Amarillo, Garlic, Albariño",16.50,coronado-springs-resort/dahlia-lounge
